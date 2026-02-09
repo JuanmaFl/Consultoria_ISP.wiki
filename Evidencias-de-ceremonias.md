@@ -1,10 +1,13 @@
-En esta sección se presentan las evidencias correspondientes a las reuniones realizadas durante el desarrollo del proyecto **Consultorias_ISP**, como soporte del proceso de levantamiento y validación de requisitos funcionales.
+En esta sección se presentan las **minutas de las reuniones realizadas durante el desarrollo del proyecto Consultorias_ISP**, las cuales sirven como **evidencia del proceso de trabajo, análisis, toma de decisiones y levantamiento de información** llevado a cabo por el equipo y el Product Owner a lo largo del proyecto.
+
+Estas evidencias respaldan las definiciones documentadas en la Wiki y permiten verificar cómo se fueron construyendo los acuerdos y lineamientos del sistema.
 
 ---
 
 ## Minutas de reuniones
 
-Las siguientes minutas documentan las sesiones de trabajo realizadas con el Product Owner y el equipo de desarrollo, evidenciando la comprensión del problema y la elicitación de necesidades del sistema.
+Las siguientes minutas documentan sesiones de trabajo realizadas con el Product Owner y el equipo de desarrollo.  
+En ellas se evidencia la comprensión del problema, la discusión de necesidades del negocio y los acuerdos alcanzados que sirvieron como insumo para la definición del sistema.
 
 - [Minuta – Reunión de contexto y necesidades (30 de enero de 2026)](https://docs.google.com/document/d/1Ob-F6yPAmljBI5vv-IwIaiKPl8mh4SnT/edit?usp=sharing)
 
@@ -14,9 +17,11 @@ Las siguientes minutas documentan las sesiones de trabajo realizadas con el Prod
 
 ## Observaciones
 
-Las minutas anteriores evidencian:
-- El entendimiento inicial del problema y del contexto del negocio.
-- La identificación de necesidades funcionales del sistema.
-- Los acuerdos alcanzados entre el Product Owner y el equipo de desarrollo.
+Las minutas presentadas permiten evidenciar:
 
-La información obtenida en estas reuniones fue utilizada como insumo para la documentación de los **requisitos funcionales** en la Wiki del proyecto.
+- El entendimiento progresivo del problema y del contexto del negocio.
+- La identificación y validación de necesidades del sistema.
+- Los acuerdos alcanzados entre el Product Owner y el equipo de desarrollo.
+- La evolución del proyecto a partir de sesiones de trabajo estructuradas.
+
+La información obtenida en estas reuniones fue utilizada como **evidencia del proceso de desarrollo** y como insumo para la documentación del proyecto en la Wiki.
