@@ -2,9 +2,8 @@
 
 Bienvenido a la **Wiki del proyecto Consultorias_ISP**.
 
-Esta wiki contiene toda la documentación oficial correspondiente al **Sprint 0 – Definición del Producto** del curso **Proyecto Integrador 2** de la **Universidad EAFIT**.
-
-Toda la información aquí presentada sigue los lineamientos establecidos en el *Documento Maestro – Sprint 0* y se utiliza como soporte para la evaluación académica y la validación con el cliente.
+Esta wiki contiene la documentación del proyecto desarrollado en el marco del curso **Proyecto Integrador 2** de la **Universidad EAFIT**.  
+Aquí se describe la estructura del proyecto, la definición del producto y los elementos de diseño necesarios para su desarrollo.
 
 ---
 
@@ -12,9 +11,9 @@ Toda la información aquí presentada sigue los lineamientos establecidos en el 
 
 **Consultorias_ISP** es una solución de software orientada a empresas del sector de **telecomunicaciones** que requieren analizar de manera eficiente la cobertura de su infraestructura de fibra óptica.
 
-Actualmente, estas empresas manejan archivos **KMZ** confidenciales que contienen información detallada sobre su red. Para verificar cobertura en direcciones específicas o evaluar proyectos con decenas o cientos de ubicaciones, es necesario abrir y analizar estos archivos manualmente en herramientas como Google Earth, lo que genera un proceso lento, repetitivo y propenso a errores.
+Actualmente, estas empresas manejan archivos **KMZ** confidenciales que contienen información detallada sobre su red. Para verificar cobertura en direcciones específicas o evaluar proyectos con decenas o cientos de ubicaciones, es necesario abrir y analizar estos archivos manualmente en herramientas como Google Earth, lo que genera un proceso lento, repetitivo y propenso a errores humanos.
 
-La solución propuesta consiste en una **plataforma web segura** que permite:
+La solución propuesta consiste en el desarrollo de una **plataforma web segura** que permite:
 
 - Cargar y gestionar múltiples archivos KMZ de infraestructura.
 - Consultar cobertura por dirección en cuestión de segundos.
@@ -22,33 +21,49 @@ La solución propuesta consiste en una **plataforma web segura** que permite:
 - Subir archivos CSV con múltiples direcciones para análisis masivo.
 - Generar y descargar reportes automáticos de cobertura, ISPs cercanos y distancias.
 
-El objetivo principal del sistema es reducir los tiempos operativos, mejorar la calidad de la información y apoyar la toma de decisiones estratégicas relacionadas con la expansión y viabilidad de proyectos de telecomunicaciones.
+El sistema busca optimizar los procesos operativos, mejorar la calidad de la información y apoyar la toma de decisiones relacionadas con proyectos de telecomunicaciones.
 
 ---
 
-## Tabla de Contenidos
+## Estructura del Proyecto
 
-1. **Introducción**  
-   1.1 Perspectiva del Producto  
-   1.2 Funciones del Producto  
-   1.3 Características de los Usuarios  
-   1.4 Restricciones  
-   1.5 Diagrama de Contexto  
-   1.6 Descripción de Actores  
+### 1. Definición del Producto
+- [[1. Generalidades del Proyecto]]
+  - Descripción del problema y su solución software
+  - Personas y roles del proyecto
+  - Público objetivo y contexto
+  - Descripción del proceso de interacción
+  - Glosario de términos
+- [[2. Determinación de necesidades]]
+  - Requisitos funcionales
+  - Análisis de la competencia
+- [[3. User Story Mapping y Backlog del Producto]]
+  - Story Mapping
+  - Backlog del producto
+  - Sprint Planning
 
-2. **Referencias**
+### 2. Diseño de la Arquitectura
+- [[4. Arquitectura]]
+  - Alcance del MVP
+  - Dimensiones del sistema y requisitos no funcionales
+  - Modelado del dominio
+  - Descripción de componentes
+  - Diagrama de componentes del sistema
 
-3. **Requisitos Específicos**  
-   3.1 Requisitos Funcionales  
-   3.2 Requisitos de Usabilidad  
-   3.3 Requisitos Lógicos de Base de Datos  
-   3.4 Restricciones  
+### 3. Diseño de Interfaces
+- [[5. Mockups y Prototipo]]
+  - Prototipo de la aplicación
+  - Pruebas iniciales de interfaz
 
-4. **Video**
-
-5. **Gestión del Proyecto**
+### 4. Gestión del Proyecto
+- [[6. Project Management]]
+  - Roles del equipo
+  - Metodología de trabajo
+  - Planificación y seguimiento de sprints
 
 ---
+
+## Información del Equipo
 
 **Nombre del equipo:** Consultorias_ISP  
 **Curso:** Proyecto Integrador 2  
