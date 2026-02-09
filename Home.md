@@ -67,4 +67,12 @@ El sistema busca optimizar los procesos operativos, mejorar la calidad de la inf
 
 **Nombre del equipo:** Consultorias_ISP  
 **Curso:** Proyecto Integrador 2  
-**Institución:** Universidad EAFIT
+**Institución:** Universidad EAFIT  
+
+**Integrantes del equipo:**
+- Yessetk Rodriguez Quintero (Wilmer)
+- Camilo Sanchez Salinas (Wilmer)
+- Laura Sofía Aceros Monsalve (Wilmer)
+- Juan Manuel Florez Robledo (Liliana)
+- Hever Andre Alfonso Jimenez (Liliana)
+- David Felipe Rios (Liliana)
