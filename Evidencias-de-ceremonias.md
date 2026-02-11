@@ -13,7 +13,7 @@ En ellas se evidencia la comprensión del problema, la discusión de necesidades
 
 - [Minuta – Elicitación de requisitos funcionales (6 de febrero de 2026)](https://docs.google.com/document/d/19R63EDzo-letd-FuXIOVKRxsLbxRbXZj/edit?usp=sharing)
 
-- [Minuta – Reunión muestra y validación prototipo para el test case (30 de enero de 2026)](https://docs.google.com/document/d/14Bu1BKk4VDhvyM1FUixom-hutCVk5LUdsvl3AdATFOg/edit?usp=sharing)
+- [Minuta – Reunión muestra y validación prototipo para el test case (10 de febrero de 2026)](https://docs.google.com/document/d/14Bu1BKk4VDhvyM1FUixom-hutCVk5LUdsvl3AdATFOg/edit?usp=sharing)
 
 ---
 
