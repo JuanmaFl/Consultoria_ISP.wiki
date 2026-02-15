@@ -1,1 +1,0 @@
-El backlog se encuentra en projects/JuanmaFl's P2 Project
