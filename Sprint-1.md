@@ -4,21 +4,80 @@
 > Para esta entrega se incluyen las secciones: **1. Descripción del Negocio**, **2. Análisis del Mercado**, **3. Producto o Servicio**.
 
 ---
+# 1. Descripción del Negocio
 
-## 1. Descripción del Negocio (por completar)
+## 1.1 Descripción del Negocio
 
-**Contenido esperado:**
-- Descripción del negocio
-- Misión y visión (alineadas con la solución y la propuesta de valor)
+El proyecto Consultorias_ISP nace como una respuesta concreta a una problemática operativa identificada en el sector de las telecomunicaciones: la gestión ineficiente del análisis de cobertura de infraestructura de fibra óptica. Actualmente, las organizaciones del sector administran información geoespacial crítica a través de archivos en formato KMZ, los cuales deben ser interpretados de manera manual mediante herramientas externas de visualización cartográfica, como Google Earth o software GIS de escritorio. Este proceso es lento, repetitivo y altamente dependiente del conocimiento técnico del usuario, lo que incrementa el riesgo de errores en la interpretación de datos y limita la capacidad de respuesta ante solicitudes comerciales o proyectos de expansión.
+
+Frente a esta realidad, Consultorias_ISP propone el desarrollo de una plataforma web especializada que centraliza, procesa y visualiza información geográfica relacionada con redes de telecomunicaciones. La solución permite cargar y gestionar archivos KMZ de múltiples proveedores, consultar cobertura por dirección en tiempo real, procesar grandes volúmenes de ubicaciones mediante archivos CSV y generar reportes automáticos de factibilidad. De esta forma, el proyecto transforma un proceso artesanal, fragmentado y dependiente de herramientas genéricas en una capacidad digital propia, escalable, trazable y orientada a las necesidades reales del negocio.
+
+El modelo de operación contempla distintos perfiles de usuario: analistas de cobertura, equipos de expansión de red, proveedores de servicios de internet (ISPs) y administradores del sistema, cada uno con accesos y funcionalidades diferenciadas que garantizan la seguridad y organización de la información. En conjunto, la plataforma se posiciona como un habilitador tecnológico que optimiza la eficiencia operativa, mejora la calidad de la información y fortalece la toma de decisiones estratégicas en organizaciones del sector telecomunicaciones.
 
 ---
 
-## 2. Análisis del Mercado (por completar)
+## 1.2 Misión
 
-**Contenido esperado:**
-- Investigación de mercado (con fuentes confiables y actualizadas)
-- Segmentación del mercado
-- Clientes objetivo (insights y necesidades)
+Proveer soluciones tecnológicas innovadoras y especializadas que permitan a las empresas del sector de telecomunicaciones optimizar sus procesos de análisis de cobertura de infraestructura de fibra óptica, mediante el uso de procesamiento geoespacial, automatización de consultas y visualización inteligente de datos. La plataforma busca contribuir a la eficiencia operativa de sus usuarios y a la toma de decisiones fundamentadas en información geográfica confiable, ágil y centralizada.
+
+---
+
+## 1.3 Visión
+
+Consolidarse como la plataforma de referencia en el análisis digital de cobertura de fibra óptica en el sector de telecomunicaciones a nivel regional y nacional, impulsando la modernización de los procesos de evaluación territorial y posicionándose como una solución escalable, segura y alineada con las tendencias de transformación digital que exigen los entornos empresariales actuales.
+
+---
+
+# 2. Análisis del Mercado
+
+## 2.1 Investigación de Mercado
+
+El sector de las telecomunicaciones en Colombia atraviesa un período de expansión sostenida, impulsado por el aumento de la demanda de conectividad de alta velocidad, la digitalización progresiva de los entornos empresariales y las políticas públicas orientadas a cerrar la brecha digital en el territorio nacional. Este contexto genera tanto oportunidades como presiones competitivas para los actores del sector, que se ven obligados a optimizar sus procesos operativos y fortalecer su capacidad de análisis territorial.
+
+Según el Reporte de Industria 2024 publicado por la Comisión de Regulación de Comunicaciones (CRC), la fibra óptica alcanzó el 47,9% de participación en los accesos de internet fijo, totalizando 4,4 millones de conexiones en 2024, lo que se refleja en un aumento del 69,5% en la velocidad promedio de descarga registrada en el país. Este crecimiento evidencia una transición tecnológica acelerada que exige a los operadores contar con herramientas capaces de gestionar y analizar información de infraestructura de manera eficiente y actualizada. Adicionalmente, al cierre del cuarto trimestre de 2024, Colombia registró un total de 9,09 millones de accesos fijos a internet, con un incremento de aproximadamente 210.000 conexiones respecto al mismo período del año anterior, según el Boletín Trimestral TIC del Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC).
+
+En este escenario de expansión, la gestión de información geoespacial se convierte en un factor crítico de competitividad. Los datos de la CRC revelan que departamentos como Vaupés, Guainía, Amazonas, Vichada y Chocó presentan la menor densidad de conexiones fijas por cada 100 habitantes, lo que evidencia un rezago estructural en la infraestructura de acceso fijo y señala zonas prioritarias de análisis y expansión para los operadores. Esta brecha de cobertura implica que los equipos de análisis territorial de los ISPs deben evaluar constantemente nuevas zonas de despliegue, lo cual demanda herramientas especializadas que agilicen ese proceso de manera confiable.
+
+En el contexto latinoamericano, Colombia se posiciona como uno de los mercados más dinámicos de la región. El país ocupó el noveno lugar entre los países de la OCDE con mayor crecimiento en fibra óptica durante 2023, y según un estudio de Telefónica Colombia, un incremento del 10% en la penetración de fibra óptica en los municipios podría traducirse en un aumento del 0,5% del PIB per cápita, lo que subraya el alto impacto estratégico que tiene la expansión de red para el desarrollo económico del país.
+
+Frente a este panorama, la tendencia hacia la automatización, el uso de plataformas web basadas en la nube y la adopción de analítica geoespacial aplicada al negocio confirman la existencia de una oportunidad real para el desarrollo de soluciones especializadas. Sin embargo, actualmente no se identifica en el mercado regional una herramienta que integre de forma cohesionada la carga de archivos KMZ, la consulta de cobertura, la visualización multiproveedor y la generación automatizada de reportes en un único entorno web. Esta ausencia representa tanto una necesidad insatisfecha como un espacio de posicionamiento estratégico para Consultorias_ISP.
+
+**Referencias:**
+- [Comisión de Regulación de Comunicaciones (CRC) — Reporte de Industria 2024](https://www.crcom.gov.co/es/pagina/reportes-de-industria)
+- [MinTIC — Boletín Trimestral TIC Q4 2024](https://mintic.gov.co/portal/inicio/Sala-de-Prensa/Noticias/)
+- [CRC — Portal de Datos Abiertos del Sector TIC (Postdata)](https://postdata.gov.co)
+
+---
+
+## 2.2 Segmentación del Mercado
+
+El mercado objetivo de Consultorias_ISP está conformado por organizaciones que operan, analizan o interactúan con infraestructura de telecomunicaciones. A partir de sus características y necesidades particulares, se identifican los siguientes segmentos:
+
+**Proveedores de Servicios de Internet (ISPs):** Empresas que administran redes de fibra óptica y requieren gestionar su información de infraestructura de forma segura, evaluar la presencia de competidores en zonas de interés y participar en procesos de análisis comparativo de cobertura.
+
+**Empresas de consultoría tecnológica y telecomunicaciones:** Organizaciones que acompañan proyectos de expansión de red, realizan estudios de factibilidad técnica y necesitan herramientas que les permitan consolidar y analizar información de múltiples proveedores en tiempos reducidos.
+
+**Áreas internas de planeación y expansión:** Unidades funcionales dentro de los operadores de red, responsables de identificar nuevas oportunidades de despliegue, evaluar la viabilidad de proyectos y optimizar la asignación de recursos técnicos y financieros.
+
+**Áreas comerciales y de atención a clientes corporativos:** Equipos que necesitan verificar con rapidez y confiabilidad la disponibilidad de servicio en ubicaciones específicas para responder solicitudes de clientes o sustentar propuestas comerciales.
+
+Cada uno de estos segmentos comparte una necesidad transversal: acceder a información geográfica confiable de manera ágil y sin depender de herramientas técnicas especializadas que requieran conocimientos avanzados en sistemas de información geográfica.
+
+---
+
+## 2.3 Clientes Objetivo
+
+Los clientes objetivo de Consultorias_ISP son los perfiles que interactúan directamente con la plataforma y se benefician de sus funcionalidades de forma diferenciada:
+
+**Analistas de cobertura:** Constituyen el usuario principal de la plataforma. Su función consiste en evaluar la disponibilidad de servicio en direcciones específicas, responder consultas de clientes y elaborar estudios de factibilidad. Sus principales necesidades son la velocidad en la obtención de resultados, la precisión en la interpretación de datos geográficos y la posibilidad de gestionar múltiples consultas de forma simultánea. Actualmente, estos usuarios invierten una cantidad considerable de tiempo en revisiones manuales que podrían automatizarse, lo que afecta directamente su productividad y la calidad de su trabajo.
+
+**Equipos de expansión de red:** Responsables de identificar zonas de crecimiento, analizar la densidad de infraestructura existente y comparar la presencia de distintos proveedores en áreas estratégicas. Valoran especialmente la capacidad de visualizar información geográfica de múltiples ISPs en un mismo entorno y de generar reportes que respalden sus decisiones de inversión y despliegue.
+
+**Proveedores de Servicios de Internet (ISPs) externos:** Participan en la plataforma como aportantes de información geoespacial, cargando sus archivos KMZ a través de mecanismos seguros y controlados. Su principal interés es gestionar su información de infraestructura sin exponer datos sensibles ni acceder a información de terceros.
+
+**Administradores del sistema:** Perfil estratégico que garantiza la operación segura y eficiente de la plataforma. Se encargan de la gestión de usuarios, la asignación de roles y permisos, el monitoreo de cargas de archivos y la supervisión general de la seguridad del sistema. Su comportamiento está orientado al control, la trazabilidad y la protección de la información.
+
+En conjunto, estos perfiles reflejan la diversidad de necesidades que Consultorias_ISP busca atender, consolidando una propuesta de valor que responde tanto a requerimientos operativos del día a día como a objetivos estratégicos de mediano y largo plazo.
 
 ---
 
