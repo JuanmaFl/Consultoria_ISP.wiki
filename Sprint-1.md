@@ -81,103 +81,124 @@ En conjunto, estos perfiles reflejan la diversidad de necesidades que Consultori
 
 ---
 
-## 3. Producto o Servicio (Sección completa)
+## 3. Producto o Servicio
 
-### 3.1 Descripción del Producto / Servicio
+*Sección completa — Consultorias\_ISP*
 
-**Consultorias_ISP** es una plataforma web especializada en el análisis de cobertura de infraestructura de fibra óptica para empresas del sector de telecomunicaciones. Su propósito es transformar un proceso actualmente manual, lento y disperso en una solución centralizada, segura y trazable que permita consultar cobertura, visualizar infraestructura geográfica y generar reportes de factibilidad de manera ágil.
+# 3.1 Descripción del Producto / Servicio
 
-El producto está diseñado para organizaciones que trabajan con archivos geoespaciales en formato **KMZ**, los cuales contienen información sensible sobre redes de telecomunicaciones. En el proceso tradicional, estos archivos deben abrirse manualmente en herramientas externas y revisarse uno por uno para determinar si una dirección cuenta o no con cobertura. Esta dinámica consume tiempo, exige conocimiento técnico y aumenta el riesgo de errores en la interpretación de la información.
+Consultorias\_ISP es una plataforma web especializada en el análisis de cobertura de infraestructura de fibra óptica para empresas del sector de telecomunicaciones. Su propósito es transformar un proceso actualmente manual, lento y disperso en una solución centralizada, segura y trazable que permita consultar cobertura, visualizar infraestructura geográfica y generar reportes de factibilidad de manera ágil.
 
-Frente a esta necesidad, la solución propuesta ofrece una experiencia digital integrada que permite:
+El producto está diseñado para organizaciones que trabajan con archivos geoespaciales en formato KMZ, los cuales contienen información sensible sobre redes de telecomunicaciones. En el proceso tradicional, estos archivos deben abrirse manualmente en herramientas externas y revisarse uno por uno para determinar si una dirección cuenta o no con cobertura. Esta dinámica consume tiempo, exige conocimiento técnico y aumenta el riesgo de errores en la interpretación de la información.
 
-* **Cargar y gestionar archivos KMZ** de diferentes proveedores ISP de forma segura.
-* **Procesar información geoespacial** para convertirla en datos consultables dentro de la plataforma.
-* **Consultar cobertura por dirección específica**, obteniendo resultados rápidos sobre disponibilidad de servicio, proximidad de infraestructura y proveedores cercanos.
-* **Visualizar la infraestructura en un mapa interactivo**, facilitando el análisis territorial y comparativo entre distintos ISPs.
-* **Subir archivos CSV con múltiples direcciones** para ejecutar consultas masivas en un solo proceso.
-* **Generar y descargar reportes automáticos** con resultados estructurados y trazables.
-* **Mantener historial de consultas y ejecuciones**, permitiendo control, seguimiento y auditoría operativa.
-* **Administrar usuarios, roles y permisos**, garantizando seguridad y acceso según perfil.
+Frente a esta necesidad, la solución propuesta ofrece una experiencia digital integrada que permite: cargar y gestionar archivos KMZ de diferentes proveedores ISP de forma segura; procesar información geoespacial para convertirla en datos consultables dentro de la plataforma; consultar cobertura por dirección específica, obteniendo resultados rápidos sobre disponibilidad de servicio, proximidad de infraestructura y proveedores cercanos; visualizar la infraestructura en un mapa interactivo; subir archivos CSV con múltiples direcciones para ejecutar consultas masivas; generar y descargar reportes automáticos con resultados estructurados y trazables; mantener historial de consultas y ejecuciones; y administrar usuarios, roles y permisos.
 
-Desde la perspectiva del servicio, **Consultorias_ISP** no solo funciona como una herramienta tecnológica, sino como un apoyo operativo para procesos de evaluación de cobertura, estudios de factibilidad y análisis de expansión de red. Su uso permite a los equipos de trabajo reducir tiempos de análisis, mejorar la consistencia de los resultados y tomar decisiones con base en información geográfica consolidada.
+Desde la perspectiva del servicio, Consultorias\_ISP no solo funciona como una herramienta tecnológica, sino como un apoyo operativo para procesos de evaluación de cobertura, estudios de factibilidad y análisis de expansión de red. Su uso permite a los equipos de trabajo reducir tiempos de análisis, mejorar la consistencia de los resultados y tomar decisiones con base en información geográfica consolidada.
 
-### 3.2 Funcionalidades principales del producto
+# 3.2 Funcionalidades principales del producto
 
-#### 3.2.1 Gestión segura de información geoespacial
+## 3.2.1 Gestión segura de información geoespacial
+
 La plataforma permite recibir archivos KMZ provenientes de proveedores de internet o de administradores autorizados, validarlos y almacenarlos de forma segura. Esto garantiza que la información de infraestructura pueda ser utilizada en los análisis sin depender de herramientas externas ni de revisiones manuales repetitivas.
 
-#### 3.2.2 Consulta individual de cobertura
+## 3.2.2 Consulta individual de cobertura
+
 El usuario puede ingresar una dirección específica en la plataforma y obtener una respuesta sobre la cobertura disponible en esa ubicación. El sistema procesa la dirección, la convierte en coordenadas y la contrasta con la información geoespacial registrada para determinar cercanía de red, posibles proveedores e información relevante para la factibilidad del servicio.
 
-#### 3.2.3 Análisis masivo por CSV
+## 3.2.3 Análisis masivo por CSV
+
 La solución permite cargar archivos con múltiples direcciones para ejecutar consultas en lote. Esta funcionalidad es especialmente valiosa para proyectos corporativos, expansiones de red o estudios de mercado que requieren evaluar muchas ubicaciones al mismo tiempo.
 
-#### 3.2.4 Visualización geográfica centralizada
+## 3.2.4 Visualización geográfica centralizada
+
 Uno de los elementos más importantes del producto es el mapa interactivo, en el cual se puede visualizar la infraestructura disponible y superponer información de diferentes ISPs. Esto facilita el análisis comparativo y mejora la comprensión del contexto geográfico de cada consulta.
 
-#### 3.2.5 Reportes automatizados
+## 3.2.5 Reportes automatizados
+
 La plataforma genera reportes descargables con los resultados obtenidos en las consultas individuales o masivas. Estos reportes permiten estandarizar la información entregada a clientes, áreas internas o equipos de expansión, aportando orden, trazabilidad y soporte documental para la toma de decisiones.
 
-### 3.3 ¿Cómo resuelve el producto el problema del cliente?
-El producto responde directamente a una necesidad crítica del sector: **agilizar y mejorar el análisis de cobertura de fibra óptica**.
+# 3.3 ¿Cómo resuelve el producto el problema del cliente?
 
-Actualmente, muchas organizaciones deben revisar manualmente archivos KMZ en herramientas de visualización geográfica para responder preguntas como:
+El producto responde directamente a una necesidad crítica del sector: agilizar y mejorar el análisis de cobertura de fibra óptica. Actualmente, muchas organizaciones deben revisar manualmente archivos KMZ en herramientas de visualización geográfica para responder preguntas como: ¿Hay cobertura en esta dirección? ¿Qué proveedor tiene infraestructura más cercana? ¿Qué zonas son viables para expansión? ¿Cómo evaluar cientos de direcciones sin invertir días o semanas de trabajo?
 
-* ¿Hay cobertura en esta dirección?
-* ¿Qué proveedor tiene infraestructura más cercana?
-* ¿Qué zonas son viables para expansión?
-* ¿Cómo evaluar cientos de direcciones sin invertir días o semanas de trabajo?
-
-La plataforma resuelve este problema al:
-
-* **Automatizar tareas repetitivas** que hoy requieren revisión manual.
-* **Centralizar la información** de múltiples proveedores en un solo entorno.
-* **Reducir tiempos operativos**, pasando de análisis largos y manuales a consultas rápidas.
-* **Disminuir errores humanos**, al aplicar una lógica uniforme en cada consulta.
-* **Facilitar la toma de decisiones**, gracias a reportes claros y visualización geográfica.
-* **Mejorar la trazabilidad**, permitiendo consultar historiales y resultados previos.
+La plataforma resuelve este problema al automatizar tareas repetitivas que hoy requieren revisión manual; centralizar la información de múltiples proveedores en un solo entorno; reducir tiempos operativos, pasando de análisis largos y manuales a consultas rápidas; disminuir errores humanos al aplicar una lógica uniforme; facilitar la toma de decisiones gracias a reportes claros y visualización geográfica; y mejorar la trazabilidad permitiendo consultar historiales y resultados previos.
 
 En otras palabras, el producto convierte un proceso artesanal y dependiente de herramientas externas en una capacidad digital propia de la organización, más eficiente, escalable y confiable.
 
-### 3.4 Propuesta de Valor
-La propuesta de valor de **Consultorias_ISP** consiste en ofrecer a empresas del sector telecomunicaciones una plataforma web especializada que **automatiza el análisis de cobertura de fibra óptica**, integrando procesamiento geoespacial, visualización en mapa, consultas individuales y masivas, y generación de reportes en un solo sistema.
+# 3.4 Propuesta de Valor
 
-El valor entregado al cliente se resume en los siguientes beneficios:
+La propuesta de valor de Consultorias\_ISP consiste en ofrecer a empresas del sector telecomunicaciones una plataforma web especializada que automatiza el análisis de cobertura de fibra óptica, integrando procesamiento geoespacial, visualización en mapa, consultas individuales y masivas, y generación de reportes en un solo sistema.
 
-* **Ahorro significativo de tiempo:** reduce drásticamente el esfuerzo requerido para analizar cobertura en una o múltiples direcciones.
-* **Mayor precisión en los resultados:** minimiza errores asociados al análisis manual de archivos geográficos.
-* **Centralización de la información:** consolida en una sola plataforma datos provenientes de distintos ISPs.
-* **Mejor soporte para decisiones estratégicas:** entrega resultados claros para evaluar factibilidad, cobertura y expansión.
-* **Facilidad de uso:** permite que usuarios no especializados en herramientas GIS puedan realizar consultas útiles para el negocio.
-* **Seguridad y control:** protege información sensible de infraestructura mediante gestión de usuarios, roles y accesos.
-* **Escalabilidad operativa:** posibilita pasar de consultas puntuales a análisis masivos sin cambiar de herramienta ni proceso.
-* **Trazabilidad y estandarización:** genera reportes uniformes y mantiene historial de consultas para respaldo operativo.
+El valor entregado al cliente se resume en los siguientes beneficios: ahorro significativo de tiempo, mayor precisión en los resultados, centralización de la información, mejor soporte para decisiones estratégicas, facilidad de uso para usuarios no especializados en GIS, seguridad y control mediante gestión de usuarios y roles, escalabilidad operativa para pasar de consultas puntuales a análisis masivos, y trazabilidad y estandarización mediante reportes uniformes e historial de consultas.
 
-### 3.5 Diferenciadores del producto
-La solución propuesta se diferencia de otras herramientas disponibles en el mercado porque no busca ser una plataforma geoespacial generalista, sino una solución **enfocada específicamente en el problema de negocio del análisis de cobertura para telecomunicaciones**.
+# 3.5 Diferenciadores del producto
 
-Sus principales diferenciadores son:
+La solución propuesta se diferencia de otras herramientas disponibles en el mercado porque no busca ser una plataforma geoespacial generalista, sino una solución enfocada específicamente en el problema de negocio del análisis de cobertura para telecomunicaciones. Sus principales diferenciadores son: está orientada a un caso de uso concreto; permite integrar en un mismo flujo la carga de KMZ, consulta de cobertura, visualización y reporte; reduce la dependencia de herramientas como Google Earth o software GIS de escritorio; facilita el uso por parte de perfiles operativos y de negocio; y responde a necesidades reales del sector, especialmente en contextos de evaluación de factibilidad y expansión.
 
-* Está orientada a un **caso de uso concreto**, no a análisis geoespaciales genéricos.
-* Permite integrar en un mismo flujo la **carga de KMZ, consulta de cobertura, visualización y reporte**.
-* Reduce la dependencia de herramientas como Google Earth o software GIS de escritorio.
-* Facilita el uso por parte de perfiles operativos y de negocio, no únicamente usuarios técnicos.
-* Responde a necesidades reales del sector telecomunicaciones, especialmente en contextos de evaluación de factibilidad y expansión.
+## 3.5.1 Análisis de antecedentes: soluciones alternativas existentes
 
-### 3.6 Valor para los clientes objetivo
+Para fundamentar los diferenciadores de Consultorias\_ISP, se presenta a continuación un análisis de las principales soluciones alternativas que existen actualmente en el mercado y que las organizaciones del sector telecomunicaciones utilizan para realizar tareas relacionadas con el análisis de cobertura de fibra óptica. Se identificaron cuatro soluciones relevantes:
 
-#### Analistas de cobertura
-Obtienen una herramienta que acelera sus consultas diarias, mejora la consistencia de los resultados y les permite responder solicitudes en menos tiempo.
+**Google Earth Pro:** Es la herramienta más comúnmente utilizada por ISPs para visualizar archivos KMZ de infraestructura de fibra óptica. Se trata de un visor geoespacial de escritorio gratuito desarrollado por Google, que permite abrir archivos KML/KMZ y visualizarlos sobre imágenes satelitales. Sin embargo, no es un sistema de información geográfica real: no cuenta con base de datos, no permite consultas automatizadas de cobertura, no genera reportes y cada archivo debe revisarse manualmente. Su flexibilidad es también su debilidad, ya que no existe estandarización en cómo se organizan los datos.
 
-#### Equipos de expansión
-Pueden analizar nuevas zonas, comparar presencia de competidores y evaluar oportunidades de despliegue con información más clara y centralizada.
+**ArcGIS de Esri:** Es la plataforma GIS líder a nivel mundial, utilizada por grandes organizaciones de telecomunicaciones para análisis espacial avanzado, planificación de red y gestión de activos. Cuenta con un módulo específico para telecomunicaciones (ArcGIS Telecom Management) que soporta el ciclo completo de planificación, diseño, construcción y operación de redes de fibra. No obstante, su costo es elevado (licencias empresariales), requiere personal altamente especializado en GIS y es excesivo para tareas puntuales de consulta de cobertura o factibilidad. No ofrece de forma nativa un flujo de consulta de cobertura por dirección ni análisis masivo por CSV sin desarrollo adicional.
 
-#### ISPs externos
-Disponen de un mecanismo controlado para cargar su infraestructura al sistema sin exponer información innecesaria ni acceder a datos de terceros.
+**VETRO FiberMap:** Es una plataforma SaaS basada en la nube, diseñada específicamente para ISPs pequeños y medianos. Permite diseñar, desplegar y documentar redes de fibra óptica en un entorno web intuitivo, importando archivos KMZ y gestionando inventarios de red. Es reconocida por su facilidad de uso y su enfoque en reemplazar Google Earth y hojas de cálculo. Sin embargo, su foco principal está en el diseño y gestión de la red física, no en la consulta de cobertura por dirección para clientes finales. No ofrece consultas masivas por CSV ni generación nativa de reportes de factibilidad estandarizados.
 
-#### Administradores del sistema
-Cuentan con funciones de control, gestión de usuarios y monitoreo operativo que garantizan orden y seguridad en la plataforma.
+**QGIS:** Es un software GIS de escritorio gratuito y de código abierto, extensible mediante plugins y con soporte para múltiples formatos geoespaciales incluyendo KMZ. Es ampliamente utilizado en contextos académicos y por organizaciones con presupuestos limitados. Sin embargo, requiere conocimiento técnico especializado en GIS, no ofrece funcionalidades nativas de consulta de cobertura por dirección, carece de gestión de roles y usuarios, no genera reportes automáticos y no es una aplicación web nativa, lo que limita la colaboración en equipo.
 
-### 3.7 Síntesis de la propuesta de valor
-En síntesis, **Consultorias_ISP** ofrece una solución especializada que transforma el análisis de cobertura de fibra óptica en un proceso **más rápido, centralizado, seguro y útil para la toma de decisiones**. Su valor principal no está únicamente en mostrar mapas, sino en convertir datos geoespaciales complejos en información práctica, accionable y comprensible para el negocio.
+## 3.5.2 Tabla comparativa de soluciones
+
+La siguiente tabla presenta una comparación detallada entre las soluciones alternativas identificadas y Consultorias\_ISP, evaluando criterios funcionales clave para el análisis de cobertura de fibra óptica:
+
+| **Criterio** | **Google Earth Pro** | **ArcGIS (Esri)** | **VETRO FiberMap** | **QGIS** | **Consultorias\_ISP** |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| Tipo de herramienta | Visor geoespacial de escritorio | Plataforma GIS empresarial | GIS en la nube para fibra | GIS de escritorio open source | Plataforma web especializada en cobertura |
+| Enfoque principal | Visualización general de archivos KML/KMZ | Análisis geoespacial avanzado y multisectorial | Diseño, despliegue y gestión de redes de fibra | Análisis geoespacial de propósito general | Análisis de cobertura y factibilidad de fibra óptica para ISPs |
+| Consulta de cobertura por dirección | No (solo visualización manual) | Requiere desarrollo personalizado | Parcial (enfocado en diseño de red) | No nativo | Sí, integrada y automatizada |
+| Carga y gestión de archivos KMZ | Sí (manual, uno por uno) | Sí (con configuración) | Importación de KMZ con conversión | Sí (con plugins) | Sí, centralizada y multiproveedor |
+| Consultas masivas por CSV | No | Requiere scripting o desarrollo | No nativo | Requiere scripting | Sí, funcionalidad nativa |
+| Generación de reportes automáticos | No | Sí (con configuración avanzada) | Parcial | Limitada | Sí, reportes descargables y estandarizados |
+| Visualización en mapa interactivo | Sí | Sí (avanzada) | Sí | Sí | Sí, con comparación multi-ISP |
+| Gestión de usuarios y roles | No | Sí | Sí | No | Sí, con perfiles diferenciados |
+| Historial y trazabilidad de consultas | No | Parcial | Parcial | No | Sí, historial completo |
+| Curva de aprendizaje | Baja | Alta (requiere expertos GIS) | Media | Media-Alta | Baja (orientada a usuarios de negocio) |
+| Costo | Gratuito | Alto (licencias empresariales) | Medio-Alto (SaaS desde ~$1,000/año) | Gratuito (open source) | Accesible (modelo SaaS) |
+| Orientación al sector telecom | No específica | Parcial (módulo Telecom) | Sí (fibra óptica) | No específica | Sí (cobertura y factibilidad ISP) |
+
+## 3.5.3 Ventajas y desventajas de las soluciones alternativas
+
+A continuación se sintetizan las principales ventajas y desventajas de cada solución alternativa, lo cual permite evidenciar el espacio de oportunidad que Consultorias\_ISP busca cubrir:
+
+| **Solución** | **Ventajas** | **Desventajas** |
+|:-:|:-:|:-:|
+| Google Earth Pro | Gratuito; interfaz intuitiva; amplia adopción; buena visualización satelital | No es un GIS real; sin base de datos; sin consultas automatizadas; cada archivo se revisa manualmente; no genera reportes; sin gestión de usuarios |
+| ArcGIS (Esri) | Plataforma GIS líder; análisis espacial avanzado; escalable a grandes organizaciones; módulo específico para telecomunicaciones | Costo elevado; alta curva de aprendizaje; requiere personal especializado GIS; excesivo para análisis de cobertura puntual; requiere desarrollo para flujos específicos |
+| VETRO FiberMap | Diseñado para ISPs; basado en la nube; fácil de usar; importa KMZ; orientado a diseño y gestión de redes de fibra | Enfocado en diseño de red, no en consulta de cobertura por dirección; sin consultas masivas por CSV; costo medio-alto; limitado en generación de reportes de factibilidad |
+| QGIS | Gratuito y open source; extensible con plugins; comunidad activa; soporta múltiples formatos | Requiere conocimiento técnico GIS; sin funcionalidades nativas de consulta de cobertura; sin gestión de roles; sin reportes automáticos; no es web nativo |
+
+## 3.5.4 Conclusión del análisis comparativo
+
+El análisis de las soluciones existentes evidencia que, si bien existen herramientas poderosas para la gestión geoespacial y el diseño de redes de fibra óptica, ninguna de ellas resuelve de forma integral y accesible el problema específico del análisis de cobertura orientado a la factibilidad del servicio para ISPs.
+
+Google Earth Pro, aunque ampliamente adoptado, carece de capacidades de consulta automatizada y genera dependencia de procesos manuales no estandarizados. ArcGIS ofrece capacidades avanzadas pero con un costo y complejidad que lo hacen inviable para organizaciones medianas o para tareas puntuales de consulta de cobertura. VETRO FiberMap se acerca al nicho de ISPs pero su enfoque está en el diseño de red, no en la consulta de cobertura por dirección ni en la generación de reportes de factibilidad. QGIS, por su parte, requiere un nivel técnico que excluye a usuarios operativos y de negocio.
+
+Consultorias\_ISP se posiciona como la única solución que integra en un solo flujo web la carga de archivos KMZ, la consulta de cobertura individual y masiva, la visualización comparativa multi-ISP, la generación de reportes estandarizados y la gestión de usuarios con trazabilidad completa, todo ello con una curva de aprendizaje baja y un costo accesible. Esta combinación de características no existe en ninguna de las alternativas analizadas, lo que valida la oportunidad de mercado y la pertinencia de la solución propuesta.
+
+# 3.6 Valor para los clientes objetivo
+
+**Analistas de cobertura:** Obtienen una herramienta que acelera sus consultas diarias, mejora la consistencia de los resultados y les permite responder solicitudes en menos tiempo.
+
+**Equipos de expansión:** Pueden analizar nuevas zonas, comparar presencia de competidores y evaluar oportunidades de despliegue con información más clara y centralizada.
+
+**ISPs externos:** Disponen de un mecanismo controlado para cargar su infraestructura al sistema sin exponer información innecesaria ni acceder a datos de terceros.
+
+**Administradores del sistema:** Cuentan con funciones de control, gestión de usuarios y monitoreo operativo que garantizan orden y seguridad en la plataforma.
+
+El análisis de antecedentes presentado en la sección 3.5 refuerza este valor: mientras que las soluciones existentes obligan a los analistas a depender de herramientas manuales (Google Earth), a invertir en plataformas costosas y complejas (ArcGIS), o a utilizar software que no está orientado a la consulta de cobertura (VETRO, QGIS), Consultorias\_ISP les ofrece una solución directa, especializada y lista para usar desde el primer día.
+
+# 3.7 Síntesis de la propuesta de valor
+
+En síntesis, Consultorias\_ISP ofrece una solución especializada que transforma el análisis de cobertura de fibra óptica en un proceso más rápido, centralizado, seguro y útil para la toma de decisiones. Su valor principal no está únicamente en mostrar mapas, sino en convertir datos geoespaciales complejos en información práctica, accionable y comprensible para el negocio.
+
+Como lo demuestra el análisis comparativo con las alternativas del mercado, no existe actualmente una solución que combine de forma nativa e integrada las capacidades de consulta de cobertura, análisis masivo, visualización multi-ISP, reportes automatizados y gestión de usuarios con la simplicidad y accesibilidad que ofrece Consultorias\_ISP. Esto posiciona al producto no solo como una mejora incremental, sino como una propuesta de valor diferenciada y con un espacio claro en el mercado de telecomunicaciones.
