@@ -439,7 +439,7 @@ def normalize_coordinate(coord_str: str) -> float:
 | HU-020 | CA-020-02 | CP-020-02 | - | PASS |
 | HU-020 | CA-020-03 | CP-020-03 | - | PASS |
 | HU-020 | CA-020-04 | CP-020-04 | - | PASS |
-| HU-001 | CA-001-01 | CP-001-01 | BUG-001, BUG-002 | PASS |
+| HU-001 | CA-001-01 | CP-001-01 | BUG-001 | PASS |
 | HU-001 | CA-001-02 | CP-001-02 | - | PASS |
 | HU-001 | CA-001-03 | CP-001-03 | - | PASS |
 | HU-001 | CA-001-04 | CP-001-04 | - | PASS |
