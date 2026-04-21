@@ -896,14 +896,6 @@ def _parse_point(coords_text):
         return None
 ```
 
-**Evidencia:**
-
-![Bug-001 Antes](screenshots/BUGS/BUG-001-antes.png)
-*Error al procesar coordenadas con altitud*
-
-![Bug-001 Después](screenshots/BUGS/BUG-001-despues.png)
-*Procesamiento exitoso después del fix*
-
 ---
 
 #### BUG-002: Polígonos no cerrados causaban error de validación
@@ -935,14 +927,6 @@ if len(outer_points) >= 3:
     return Polygon(outer_points, srid=4326)
 ```
 
-**Evidencia:**
-
-![Bug-002 Antes](screenshots/BUGS/BUG-002-antes.png)
-*Error de polígono no cerrado*
-
-![Bug-002 Después](screenshots/BUGS/BUG-002-despues.png)
-*Polígono procesado correctamente*
-
 ---
 
 #### BUG-003: CSV con comas decimales no se procesaba correctamente
@@ -973,14 +957,6 @@ def normalize_coordinate(coord_str: str) -> float:
     coord_clean = coord_str.strip().replace(',', '.')
     return float(coord_clean)
 ```
-
-**Evidencia:**
-
-![Bug-003 Antes](screenshots/BUGS/BUG-003-antes.png)
-*Error al procesar CSV con comas decimales*
-
-![Bug-003 Después](screenshots/BUGS/BUG-003-despues.png)
-*CSV procesado exitosamente*
 
 ---
 
