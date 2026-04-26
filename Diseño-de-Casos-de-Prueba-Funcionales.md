@@ -31,7 +31,7 @@
 
 **CP-019-01: Registro exitoso con datos válidos**
 
-![Registro exitoso](../docs/screenshots/HU-019/CP-019-01-registro-exitoso.png)
+![Registro exitoso](/docs/screenshots/HU-019/CP-019-01-registro-exitoso.png)
 
 **CP-019-02: Registro con username duplicado**
 
