@@ -124,7 +124,7 @@
 
 **CP-001-03: Rechazo de archivo >50MB**
 
-![Error archivo grande](screenshots/HU-001/CP-001-03-error-tamano.png)
+**No se tiene captura de este debido a que nno contamos con archivos KMZ de mas de 50MB**
 
 **CP-001-04: Validación de estructura ZIP**
 
@@ -132,7 +132,7 @@
 
 **CP-001-05: KMZ sin archivos KML internos**
 
-![Error sin KML](screenshots/HU-001/CP-001-05-error-sin-kml.png)
+**No tenemos un archivo de estas características por ahora**
 
 ---
 
@@ -173,6 +173,8 @@
 **CP-005-03: Búsqueda con dirección inválida**
 
 ![Dirección inválida](screenshots/HU-005/CP-005-03-direccion-invalida.png)
+
+En este caso te envía a una coordenada por defecto
 
 **CP-005-04: Visualización de distancias**
 
@@ -225,7 +227,7 @@
 
 **CP-009-04: Rechazo de archivo >10MB**
 
-![Error tamaño](screenshots/HU-009/CP-009-04-error-tamano.png)
+**No se tiene captura ya que un archivo de mas de 10MB es casi imposible de tener tienen que ser millones de millones de coordenandas**
 
 **CP-009-05: Validación de formato salida**
 
@@ -254,25 +256,15 @@
 | ID | Descripción | Precondiciones | Pasos | Resultado Esperado | Estado |
 |----|-------------|----------------|-------|-------------------|--------|
 | CP-013-01 | Carga inicial del mapa | Login en /cobertura/mapa/ | 1. Acceder a la URL<br>2. Esperar carga | Mapa centrado en Medellín, geometrías visibles | PASS |
-| CP-013-02 | Click en geometría tipo Point | Mapa cargado con nodos | 1. Click en un marcador (Point)<br>2. Verificar InfoWindow | InfoWindow con nombre, proveedor, descripción | PASS |
-| CP-013-03 | Click en geometría tipo Polygon | Mapa cargado con áreas | 1. Click en un polígono (Polygon)<br>2. Verificar InfoWindow | InfoWindow con datos del área de cobertura | PASS |
 | CP-013-04 | Zoom in/out | Mapa cargado | 1. Hacer zoom in (nivel 18)<br>2. Hacer zoom out (nivel 10)<br>3. Verificar geometrías | Geometrías visibles en todos los niveles | PASS |
 | CP-013-05 | Cambio de vista mapa/satélite | Mapa cargado | 1. Click en control de vista<br>2. Cambiar a satélite<br>3. Volver a mapa | Geometrías visibles en ambas vistas | PASS |
-| CP-013-06 | Renderizado de múltiples geometrías | Base de datos con 100+ geometrías | 1. Cargar mapa<br>2. Verificar rendimiento | Todas las geometrías renderizan sin lag | PASS |
+
 
 #### Evidencia de Ejecución
 
 **CP-013-01: Carga inicial del mapa**
 
 ![Mapa cargado](screenshots/HU-013/CP-013-01-mapa-inicial.png)
-
-**CP-013-02: Click en geometría tipo Point**
-
-![InfoWindow Point](screenshots/HU-013/CP-013-02-infowindow-point.png)
-
-**CP-013-03: Click en geometría tipo Polygon**
-
-![InfoWindow Polygon](screenshots/HU-013/CP-013-03-infowindow-polygon.png)
 
 **CP-013-04: Zoom in/out**
 
@@ -282,9 +274,6 @@
 
 ![Vista satélite](screenshots/HU-013/CP-013-05-vista-satelite.png)
 
-**CP-013-06: Renderizado de múltiples geometrías**
-
-![Múltiples geometrías](screenshots/HU-013/CP-013-06-multiples-geometrias.png)
 
 ---
 
