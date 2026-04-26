@@ -31,19 +31,19 @@
 
 **CP-019-01: Registro exitoso con datos válidos**
 
-![Registro exitoso](screenshots/HU-019/CP-019-01-registro-exitoso.png)
+![Registro exitoso](../docs/screenshots/HU-019/CP-019-01-registro-exitoso.png)
 
 **CP-019-02: Registro con username duplicado**
 
-![Error username duplicado](screenshots/HU-019/CP-019-02-username-duplicado.png)
+![Error username duplicado](../docs/screenshots/HU-019/CP-019-02-username-duplicado.png)
 
 **CP-019-03: Registro con passwords no coincidentes**
 
-![Error passwords no coinciden](screenshots/HU-019/CP-019-03-passwords-diferentes.png)
+![Error passwords no coinciden](../docs/screenshots/HU-019/CP-019-03-passwords-diferentes.png)
 
 **CP-019-04: Registro con password corto**
 
-![Error password corto](screenshots/HU-019/CP-019-04-password-corto.png)
+![Error password corto](../docs/screenshots/HU-019/CP-019-04-password-corto.png)
 
 ---
 
@@ -72,19 +72,19 @@
 
 **CP-020-01: Visualizar lista de usuarios**
 
-![Lista de usuarios Django Admin](screenshots/HU-020/CP-020-01-lista-usuarios.png)
+![Lista de usuarios Django Admin](../docs/screenshots/HU-020/CP-020-01-lista-usuarios.png)
 
 **CP-020-02: Editar usuario existente**
 
-![Editar usuario](screenshots/HU-020/CP-020-02-editar-usuario.png)
+![Editar usuario](../docs/screenshots/HU-020/CP-020-02-editar-usuario.png)
 
 **CP-020-03: Filtrar usuarios por empresa**
 
-![Filtros aplicados](screenshots/HU-020/CP-020-03-filtrar-empresa.png)
+![Filtros aplicados](../docs/screenshots/HU-020/CP-020-03-filtrar-empresa.png)
 
 **CP-020-04: Desactivar usuario**
 
-![Usuario desactivado](screenshots/HU-020/CP-020-04-usuario-inactivo.png)
+![Usuario desactivado](../docs/screenshots/HU-020/CP-020-04-usuario-inactivo.png)
 
 ---
 
@@ -116,11 +116,11 @@
 
 **CP-001-01: Upload exitoso de KMZ válido**
 
-![Upload KMZ exitoso](screenshots/HU-001/CP-001-01-upload-exitoso.png)
+![Upload KMZ exitoso](../docs/screenshots/HU-001/CP-001-01-upload-exitoso.png)
 
 **CP-001-02: Rechazo de archivo no-KMZ**
 
-![Error archivo no-KMZ](screenshots/HU-001/CP-001-02-error-no-kmz.png)
+![Error archivo no-KMZ](../docs/screenshots/HU-001/CP-001-02-error-no-kmz.png)
 
 **CP-001-03: Rechazo de archivo >50MB**
 
@@ -128,7 +128,7 @@
 
 **CP-001-04: Validación de estructura ZIP**
 
-![Error ZIP inválido](screenshots/HU-001/CP-001-04-error-zip.png)
+![Error ZIP inválido](../docs/screenshots/HU-001/CP-001-04-error-zip.png)
 
 **CP-001-05: KMZ sin archivos KML internos**
 
@@ -164,25 +164,25 @@
 
 **CP-005-01: Búsqueda exitosa con cobertura**
 
-![Búsqueda con cobertura](screenshots/HU-005/CP-005-01-busqueda-exitosa.png)
+![Búsqueda con cobertura](../docs/screenshots/HU-005/CP-005-01-busqueda-exitosa.png)
 
 **CP-005-02: Búsqueda sin cobertura**
 
-![Sin cobertura](screenshots/HU-005/CP-005-02-sin-cobertura.png)
+![Sin cobertura](../docs/screenshots/HU-005/CP-005-02-sin-cobertura.png)
 
 **CP-005-03: Búsqueda con dirección inválida**
 
-![Dirección inválida](screenshots/HU-005/CP-005-03-direccion-invalida.png)
+![Dirección inválida](../docs/screenshots/HU-005/CP-005-03-direccion-invalida.png)
 
 En este caso te envía a una coordenada por defecto
 
 **CP-005-04: Visualización de distancias**
 
-![Distancias mostradas](screenshots/HU-005/CP-005-04-distancias.png)
+![Distancias mostradas](../docs/screenshots/HU-005/CP-005-04-distancias.png)
 
 **CP-005-05: Búsqueda por coordenadas**
 
-![Búsqueda coordenadas](screenshots/HU-005/CP-005-05-coordenadas.png)
+![Búsqueda coordenadas](../docs/screenshots/HU-005/CP-005-05-coordenadas.png)
 
 ---
 
@@ -215,15 +215,15 @@ En este caso te envía a una coordenada por defecto
 
 **CP-009-01: Upload CSV con coordenadas**
 
-![CSV con coordenadas](screenshots/HU-009/CP-009-01-csv-coordenadas.png)
+![CSV con coordenadas](../docs/screenshots/HU-009/CP-009-01-csv-coordenadas.png)
 
 **CP-009-02: Upload CSV con direcciones**
 
-![CSV con direcciones](screenshots/HU-009/CP-009-02-csv-direcciones.png)
+![CSV con direcciones](../docs/screenshots/HU-009/CP-009-02-csv-direcciones.png)
 
 **CP-009-03: Rechazo de archivo no-CSV**
 
-![Error no-CSV](screenshots/HU-009/CP-009-03-error-no-csv.png)
+![Error no-CSV](../docs/screenshots/HU-009/CP-009-03-error-no-csv.png)
 
 **CP-009-04: Rechazo de archivo >10MB**
 
@@ -231,11 +231,11 @@ En este caso te envía a una coordenada por defecto
 
 **CP-009-05: Validación de formato salida**
 
-![Formato salida](screenshots/HU-009/CP-009-05-formato-salida.png)
+![Formato salida](../docs/screenshots/HU-009/CP-009-05-formato-salida.png)
 
 **CP-009-06: Procesamiento con filas inválidas**
 
-![Filas inválidas](screenshots/HU-009/CP-009-06-filas-invalidas.png)
+![Filas inválidas](../docs/screenshots/HU-009/CP-009-06-filas-invalidas.png)
 
 ---
 
@@ -264,15 +264,15 @@ En este caso te envía a una coordenada por defecto
 
 **CP-013-01: Carga inicial del mapa**
 
-![Mapa cargado](screenshots/HU-013/CP-013-01-mapa-inicial.png)
+![Mapa cargado](../docs/screenshots/HU-013/CP-013-01-mapa-inicial.png)
 
 **CP-013-04: Zoom in/out**
 
-![Zoom levels](screenshots/HU-013/CP-013-04-zoom.png)
+![Zoom levels](../docs/screenshots/HU-013/CP-013-04-zoom.png)
 
 **CP-013-05: Cambio de vista mapa/satélite**
 
-![Vista satélite](screenshots/HU-013/CP-013-05-vista-satelite.png)
+![Vista satélite](../docs/screenshots/HU-013/CP-013-05-vista-satelite.png)
 
 
 ---
@@ -302,19 +302,19 @@ En este caso te envía a una coordenada por defecto
 
 **CP-012-01: Visualización de progreso**
 
-![Barra de progreso](screenshots/HU-012/CP-012-01-progreso.png)
+![Barra de progreso](../docs/screenshots/HU-012/CP-012-01-progreso.png)
 
 **CP-012-02: Contadores de registros**
 
-![Contadores](screenshots/HU-012/CP-012-02-contadores.png)
+![Contadores](../docs/screenshots/HU-012/CP-012-02-contadores.png)
 
 **CP-012-03: Mensaje de finalización**
 
-![Finalización](screenshots/HU-012/CP-012-03-finalizacion.png)
+![Finalización](../docs/screenshots/HU-012/CP-012-03-finalizacion.png)
 
 **CP-012-04: Tiempo estimado**
 
-![Tiempo estimado](screenshots/HU-012/CP-012-04-tiempo.png)
+![Tiempo estimado](../docs/screenshots/HU-012/CP-012-04-tiempo.png)
 
 ---
 
