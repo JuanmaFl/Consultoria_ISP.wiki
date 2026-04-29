@@ -1,6 +1,176 @@
 # Sprint 2 — MVP Versión 2
 
 ---
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>1. Finanzas</h1>
+<h2>Presupuesto Pre-Operación</h2>
+<p>Elaboramos un presupuesto global para la ejecución del proyecto, considerando los recursos necesarios para el desarrollo, despliegue y puesta en marcha del Sistema de Consulta de Cobertura ISP.</p>
+
+
+RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL
+-- | -- | -- | -- | --
+**PERSONAL** |   |   |   |  
+Desarrollador Full-Stack | Mes | $2,500,000 | 3 | $7,500,000
+Scrum Master / Product Owner | Mes | $3,500,000 | 1.5 | $5,250,000
+Diseñador UX/UI | Mes | $2,000,000 | 0.5 | $1,000,000
+**EQUIPOS** |   |   |   |  
+Servidor Contabo VPS 8GB | Mes | €25 (~$110,000) | 4 | $440,000
+Computadores desarrollo | Unidad | $3,000,000 | 3 | $9,000,000
+Almacenamiento backup externo | Unidad | $300,000 | 2 | $600,000
+**LICENCIAS Y ACTIVOS DIGITALES** |   |   |   |  
+Google Maps API (desarrollo) | Mes | $200 (~$880,000) | 4 | $3,520,000
+GitHub Pro (repositorio privado) | Mes | $4 (~$18,000) | 4 | $72,000
+Certificado SSL comercial | Año | $150 (~$660,000) | 1 | $660,000
+Licencia PostgreSQL + PostGIS | N/A | $0 (Open Source) | 1 | $0
+Licencia Django Framework | N/A | $0 (Open Source) | 1 | $0
+**TRANSPORTE** |   |   |   |  
+Reuniones con cliente (gasolina) | Visita | $50,000 | 8 | $400,000
+REGISTRO DE PROPIEDAD INTELECTUAL |   |   |   |  
+Registro de software | Trámite | $500,000 | 1 | $500,000
+Asesoría legal contratos | Hora | $200,000 | 5 | $1,000,000
+**PUBLICIDAD** |   |   |   |  
+Sitio web corporativo | Proyecto | $1,500,000 | 1 | $1,500,000
+Material presentación comercial | Set | $300,000 | 1 | $300,000
+Demos y pruebas concepto | Evento | $200,000 | 3 | $600,000
+**TOTAL** |   |   |   | $31,342,000
+
+<html>
+<body>
+<!--StartFragment--><h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">Costos Fijos</h3>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Costos que se mantienen independientes del número de productos o clientes, estimamos su valor aproximado mensual.</p>
+<div class="overflow-x-auto w-full px-2 mb-6">
+
+ 
+| **Rubro** | **Valor Mensual** |
+|-------|---------------|
+| Servidor Contabo VPS 8GB RAM | $110,000 |
+| Dominio y SSL | $60,000 |
+| Google Maps API (base) | $200,000 |
+| Mantenimiento y soporte técnico | $1,500,000 |
+| Backup y almacenamiento en nube | $80,000 |
+| Monitoreo y seguridad (Cloudflare, etc.) | $40,000 |
+| Gestor de proyectos (Jira/Trello Pro) | $30,000 |
+| Comunicaciones (Slack, email corporativo) | $20,000 |
+| **TOTAL COSTOS FIJOS** | **$2,040,000** |
+
+</div><!--EndFragment-->
+</body>
+</html>
+
+
+<html>
+<body>
+<!--StartFragment--><h3 class="text-text-100 mt-2 -mb-1 text-base font-bold">Costos Variables</h3>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">Son costos asociados a la cantidad de productos o clientes.</p>
+<div class="overflow-x-auto w-full px-2 mb-6">
+
+| **Rubro** | **Valor por Unidad o Cliente** |
+|-------|----------------------------|
+| API calls adicionales Google Maps | $15,000 |
+| Almacenamiento adicional por cliente (KMZ) | $5,000 |
+| Procesamiento de datos (queries) | $3,000 |
+| Soporte técnico dedicado | $25,000 |
+| Backup incremental por cliente | $2,000 |
+| **TOTAL POR CLIENTE** | **$50,000** |
+
+</div><!--EndFragment-->
+</body>
+</html>
+
+## Modelo de Negocio B2B
+ 
+### Segmentación de Clientes
+ 
+El sistema está diseñado como una plataforma B2B (Business-to-Business) dirigida a empresas y entidades del sector de telecomunicaciones:
+ 
+| **Tipo de Cliente** | **Descripción** | **Perfil de Uso** |
+|-----------------|-------------|---------------|
+| **Empresas Consultoras** | Empresas que asesoran a ISPs en expansión | 3-5 usuarios, 500 consultas/mes |
+| **ISPs Pequeños** | Proveedores locales evaluando competencia | 2-3 usuarios, 300 consultas/mes |
+| **ISPs Medianos/Grandes** | Proveedores analizando mercado y expansión | 5-10 usuarios, 1000+ consultas/mes |
+| **Instituciones Gubernamentales** | Entidades reguladoras del sector telecomunicaciones | 3-5 usuarios, acceso ilimitado |
+
+### Estructura de Precios (Suscripción Mensual)
+ 
+| Plan | Usuarios | Consultas/Mes | KMZ Almacenados | Precio Mensual | Margen |
+|------|----------|---------------|-----------------|----------------|--------|
+| **Básico** | 2 | 300 | 5 | $800,000 | 61% |
+| **Profesional** | 5 | 1,000 | 15 | $1,800,000 | 72% |
+| **Enterprise** | 10 | Ilimitadas | 50 | $3,500,000 | 78% |
+| **Gobierno** | 5 | Ilimitadas | 30 | $2,500,000 | 75% |
+ 
+**Servicios Adicionales:**
+- Consultoría técnica: $300,000/hora
+- Migración de datos: $1,500,000 (una vez)
+- Capacitación presencial: $800,000/sesión
+- Soporte 24/7 dedicado: +$500,000/mes
+
+## Proyección de Clientes (Año 1)
+ 
+| Trimestre | Clientes Básico | Clientes Pro | Clientes Enterprise | Ingreso Mensual Promedio |
+|-----------|-----------------|--------------|---------------------|--------------------------|
+| Q1 (Mes 1-3) | 2 | 1 | 0 | $3,400,000 |
+| Q2 (Mes 4-6) | 3 | 2 | 1 | $9,700,000 |
+| Q3 (Mes 7-9) | 4 | 3 | 1 | $12,100,000 |
+| Q4 (Mes 10-12) | 5 | 4 | 2 | $18,200,000 |
+ 
+**Proyección de Ingresos Anual Año 1:** $129,600,000
+
+### Punto de Equilibrio
+ 
+**Costos Fijos Mensuales:** $2,040,000
+ 
+**Escenario Conservador (solo clientes Básico):**
+- Costo variable por cliente: $50,000
+- Precio por cliente: $800,000
+- Margen de contribución: $750,000
+**Punto de equilibrio:** 2,040,000 ÷ 750,000 = **2.72 clientes ≈ 3 clientes Básico**
+ 
+**Escenario con Mix de Clientes (Q2):**
+- 3 Básico + 2 Pro + 1 Enterprise = $9,700,000 ingreso mensual
+- Costos variables (6 clientes × $50,000) = $300,000
+- Costos fijos = $2,040,000
+- **Utilidad neta mensual: $7,360,000**
+
+### Retorno de Inversión (ROI)
+ 
+**Inversión Inicial (Pre-operación):** $31,342,000
+ 
+**Escenario Proyectado Año 1:**
+- Mes 1-3: 2 clientes → Ingreso promedio $3,400,000/mes
+- Mes 4-6: 4 clientes → Ingreso promedio $6,550,000/mes
+- Mes 7-9: 5 clientes → Ingreso promedio $8,625,000/mes
+- Mes 10-12: 7 clientes → Ingreso promedio $12,475,000/mes
+**Análisis Financiero Anual:**
+- Ingresos totales año 1: $129,600,000
+- Costos operación año 1 (12 meses): $30,000,000
+- **Utilidad neta año 1: $99,600,000**
+**ROI Año 1:** (99,600,000 - 31,342,000) ÷ 31,342,000 = **218%**
+ 
+**Recuperación de inversión:** **Mes 4-5** aproximadamente
+
+<h3>Conclusiones</h3>
+<ol>
+<li>
+<p><strong>Viabilidad Financiera Alta:</strong> El proyecto presenta un ROI superior al 200% en el primer año, con recuperación de inversión en menos de 6 meses.</p>
+</li>
+<li>
+<p><strong>Modelo Escalable:</strong> Los costos variables por cliente ($50,000) son significativamente menores que el precio de venta, permitiendo márgenes saludables.</p>
+</li>
+<li>
+<p><strong>Bajo Punto de Equilibrio:</strong> Con solo 3 clientes básicos se cubren los costos fijos, reduciendo el riesgo financiero.</p>
+</li>
+<li>
+<p><strong>Modelo de Seguridad Justificado:</strong> La creación manual de perfiles está plenamente justificada por la naturaleza confidencial de los datos y el modelo B2B del negocio.</p>
+</li>
+<li>
+<p><strong>Crecimiento Sostenible:</strong> La proyección conservadora de captación de clientes permite un crecimiento controlado y sostenible.</p>
+</li>
+</ol></body></html><!--EndFragment-->
+
+---
+
 
 ## Protocolo de Pruebas de Usabilidad
 
