@@ -170,7 +170,301 @@ El sistema está diseñado como una plataforma B2B (Business-to-Business) dirigi
 </ol></body></html><!--EndFragment-->
 
 ---
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2>2. Inventario de Riesgos</h2>
+<p>Identifique los posibles riesgos asociados al desarrollo y operación del proyecto:</p>
 
+Código | Riesgo | Descripción
+-- | -- | --
+R1 | Falla del servidor | Interrupción de la potencia durante 5 minutos por falla en la UPS o caída del servidor VPS Contabo
+R2 | Limitaciones de procesamiento KMZ | El servidor actual (8GB RAM) no puede procesar archivos KMZ masivos (>500MB) causando timeouts
+R3 | Exceso de costos Google Maps API | Superación del límite de API calls mensuales ($200) por uso excesivo de geocodificación
+R4 | Integración fallida con APIs externas | Errores de comunicación o cambios en endpoints de Google Maps API causando funcionalidades rotas
+R5 | Corrupción de base de datos PostGIS | Pérdida o corrupción de datos geoespaciales por fallas de disco o transacciones incompletas
+R6 | Filtración de datos confidenciales | Acceso no autorizado a archivos KMZ con infraestructura crítica de ISPs
+R7 | Falta de escalabilidad de almacenamiento | Límite de almacenamiento alcanzado por acumulación de archivos KMZ históricos
+R8 | Degradación de performance | Consultas lentas (>10 segundos) por volumen de datos sin optimización de índices
+R9 | Backup fallido | Sistema de respaldo no funciona correctamente resultando en pérdida de datos
+R10 | Ataques de seguridad | Intentos maliciosos de DDoS o SQL Injection explotando vulnerabilidades del sistema
+R11 | Incompatibilidad de archivos KMZ | Clientes suben archivos con formatos no estándar causando errores de parseo
+R12 | Pérdida de clientes por downtime | Disponibilidad <99% mensual genera pérdida de confianza y cancelación de contratos
+R13 | Falta de recursos humanos | Desarrollador principal no disponible sin documentación adecuada de transferencia
+R14 | Cambios en requisitos legales | Nuevas regulaciones de protección de datos requieren modificaciones mayores
+R15 | Falta de capacidad del servidor | Hardware insuficiente para escalar (requiere mínimo 16GB RAM y 500GB almacenamiento)
+
+---
+### Clasificación de Riesgos en la Matriz
+ 
+| Código | Riesgo | Probabilidad | Impacto | Clasificación | Nivel de Riesgo |
+|--------|--------|--------------|---------|---------------|-----------------|
+| **R1** | Falla del servidor | Poco Probable | Crítico | Poco Probable + Crítico | 🟡 **Riesgo Moderado** |
+| **R2** | Limitaciones procesamiento KMZ | Muy Probable | Moderado | Muy Probable + Moderado | 🟡 **Riesgo Moderado** |
+| **R3** | Exceso costos Google Maps API | Posible | Moderado | Posible + Moderado | 🟡 **Riesgo Moderado** |
+| **R4** | Integración fallida APIs | Posible | Crítico | Posible + Crítico | 🟡 **Riesgo Moderado** |
+| **R5** | Corrupción base datos PostGIS | Poco Probable | Catastrófico | Poco Probable + Catastrófico | 🟡 **Riesgo Alto** |
+| **R6** | Filtración datos confidenciales | Poco Probable | Catastrófico | Poco Probable + Catastrófico | 🟡 **Riesgo Alto** |
+| **R7** | Falta escalabilidad almacenamiento | Muy Probable | Moderado | Muy Probable + Moderado | 🟡 **Riesgo Moderado** |
+| **R8** | Degradación performance | Muy Probable | Moderado | Muy Probable + Moderado | 🟡 **Riesgo Moderado** |
+| **R9** | Backup fallido | Posible | Crítico | Posible + Crítico | 🟡 **Riesgo Moderado** |
+| **R10** | Ataques seguridad | Poco Probable | Crítico | Poco Probable + Crítico | 🟡 **Riesgo Moderado** |
+| **R11** | Incompatibilidad archivos KMZ | Muy Probable | Marginal | Muy Probable + Marginal | 🟢 **Riesgo Bajo** |
+| **R12** | Pérdida clientes downtime | Posible | Catastrófico | Posible + Catastrófico | 🟡 **Riesgo Alto** |
+| **R13** | Falta recursos humanos | Poco Probable | Moderado | Poco Probable + Moderado | 🟢 **Riesgo Bajo** |
+| **R14** | Cambios requisitos legales | Raro | Moderado | Raro + Moderado | 🟢 **Riesgo Bajo** |
+| **R15** | Falta capacidad servidor | Muy Probable | Crítico | Muy Probable + Crítico | 🟡 **Riesgo Moderado** |
+ 
+---
+ 
+### Resumen por Nivel de Riesgo
+ 
+| Nivel | Cantidad | Riesgos |
+|-------|----------|---------|
+| 🔴 **Riesgo Extremo** | 0 | - |
+| 🟡 **Riesgo Alto** | 3 | R5, R6, R12 |
+| 🟡 **Riesgo Moderado** | 9 | R1, R2, R3, R4, R7, R8, R9, R10, R15 |
+| 🟢 **Riesgo Bajo** | 3 | R11, R13, R14 |
+ 
+---
+## Matriz RACI
+ 
+Use la matriz RACI (R: Responsible, A: Accountable, C: Consulted, I: Informed) para establecer el nivel de involucramiento de las personas en el proyecto; incluido el Product Owner.
+ 
+| Actividad de Gestión de Riesgos | Product Owner (PO) | Scrum Master (SM) | Tech Lead (TL) | Desarrolladores | Stakeholder ISPs |
+|----------------------------------|-------------------|-------------------|----------------|-----------------|------------------|
+| **1. Identificar riesgos** | A | R | C | I | I |
+| **2. Evaluar probabilidad e impacto** | C | A | R | C | I |
+| **3. Definir estrategias de mitigación** | A | C | R | C | I |
+| **4. Implementar controles técnicos** | I | C | A | R | I |
+| **5. Monitoreo continuo de riesgos** | I | A | R | C | I |
+| **6. Comunicar incidentes críticos** | A | R | R | C | I |
+| **7. Aprobar upgrades de infraestructura** | A | C | R | I | I |
+| **8. Revisar backups y recuperación** | C | A | R | C | I |
+| **9. Auditoría de seguridad** | A | C | R | C | C |
+| **10. Actualizar documentación de riesgos** | C | A | R | C | I |
+ 
+---
+## Estrategias de Mitigación
+ 
+Después de identificar y analizar los riesgos asociados al proyecto, se debe plantear al menos una estrategia para mitigar o contener cada uno de ellos.
+ 
+Dichas estrategias deben ser coherentes con los responsables, pertinentes a la probabilidad y efectivas frente al impacto de sus respectivos riesgos.
+ 
+### R1: Falla del Servidor
+**Nivel:** 🟡 Moderado | **Responsable:** Tech Lead
+ 
+**Estrategias:**
+1. Implementar UPS en datacenter para manejar cortes de luz de hasta 15 minutos
+2. Configurar monitoreo 24/7 con alertas automáticas (UptimeRobot/Pingdom)
+3. Documentar procedimiento de recuperación ante desastres
+4. Verificar SLA de Contabo (uptime garantizado 99.9%)
+ 
+### R2: Limitaciones de Procesamiento KMZ
+**Nivel:** 🟡 Moderado | **Responsable:** Desarrolladores + Tech Lead
+ 
+**Estrategias:**
+1. **Upgrade inmediato:** Migrar a VPS 16GB RAM (Contabo Cloud VPS M)
+2. Implementar procesamiento asíncrono con Celery + Redis
+3. Validar tamaño de archivos: rechazar uploads >2GB
+4. Optimizar parseo con `ogr2ogr` usando chunk processing
+5. Implementar caché de geometrías procesadas
+**Costo:** €10/mes adicional + 40 horas desarrollo
+ 
+
+### R3: Exceso de Costos Google Maps API
+**Nivel:** 🟡 Moderado | **Responsable:** Tech Lead + Product Owner
+ 
+**Estrategias:**
+1. Configurar alertas en Google Cloud Console al 80% del presupuesto
+2. Implementar caché local de resultados de geocoding
+3. Limitar consultas por cliente (100/día plan Básico)
+4. Usar Static Maps API en reportes PDF (más económico)
+5. Evaluar alternativas (Mapbox/OpenStreetMap) como backup
+**Costo:** Buffer $100/mes adicional
+ 
+ 
+### R4: Integración Fallida con APIs Externas
+**Nivel:** 🟡 Moderado | **Responsable:** Tech Lead + Desarrolladores
+ 
+**Estrategias:**
+1. Usar versiones estables de Google Maps API (v=3.55 fijo)
+2. Implementar retry logic (3 intentos con backoff exponencial)
+3. Fallback gracioso: mostrar mensaje en lugar de error 500
+4. Monitoreo automático de endpoints con alertas
+5. Tests automatizados de integración cada 6 horas
+**Costo:** 20 horas desarrollo
+ 
+ 
+### R5: Corrupción de Base de Datos PostGIS
+**Nivel:** 🟡 Alto | **Responsable:** Tech Lead + Scrum Master
+ 
+**Estrategias:**
+1. Backups automáticos diarios con `pg_dump` (2 AM, retención 30 días)
+2. Implementar WAL archiving para recuperación point-in-time
+3. Réplica standby en servidor secundario (consideración futura)
+4. Script semanal de validación: `VACUUM ANALYZE` + `ST_IsValid()`
+5. Usar `@transaction.atomic` en todas las operaciones críticas
+**Costo:** $50,000/mes (almacenamiento backups) + 16 horas configuración
+ 
+ 
+### R6: Filtración de Datos Confidenciales
+**Nivel:** 🟡 Alto | **Responsable:** Product Owner + Tech Lead
+ 
+**Estrategias:**
+1. **2FA obligatorio** para todos los usuarios sin excepción
+2. Encriptación AES-256 de archivos KMZ en disco
+3. Auditoría completa de accesos (tabla `AccessLog`)
+4. No permitir descarga directa de KMZ, solo visualización
+5. Firewall Nginx bloqueando acceso a `/media/kmz/`
+6. NDAs legales con todos los clientes
+**Costo:** 30 horas desarrollo
+ 
+ 
+### R7: Falta de Escalabilidad de Almacenamiento
+**Nivel:** 🟡 Moderado | **Responsable:** Tech Lead + Product Owner
+ 
+**Estrategias:**
+1. **Upgrade a 500GB SSD** desde el inicio
+2. Script mensual de limpieza (archivos >6 meses sin acceso)
+3. Compresión de archivos para ahorrar 30-40% espacio
+4. Considerar AWS S3/Backblaze B2 para archivos históricos
+5. Alertas automáticas al alcanzar 80% capacidad (400GB)
+**Costo:** €15/mes adicional o $5/mes (S3 Glacier)
+ 
+ 
+### R8: Degradación de Performance
+**Nivel:** 🟡 Moderado | **Responsable:** Desarrolladores + Tech Lead
+ 
+**Estrategias:**
+1. Crear índices GIST en columnas `geom` de tablas PostGIS
+2. Paginación: limitar mapa a 500 registros visibles
+3. Implementar Redis para cachear queries frecuentes
+4. Usar `ST_DWithin` en lugar de `ST_Distance` para proximidad
+5. CDN Cloudflare para assets estáticos
+**Costo:** 24 horas desarrollo
+ 
+ 
+### R9: Backup Fallido
+**Nivel:** 🟡 Moderado | **Responsable:** Scrum Master + Tech Lead
+ 
+**Estrategias:**
+1. Script de verificación automática de integridad (`pg_restore --list`)
+2. Email diario confirmando éxito/fallo de backup
+3. Almacenamiento remoto en Backblaze B2/Google Drive
+4. Testing de restauración completa cada trimestre
+5. Múltiples generaciones: diario (7 días), semanal (4), mensual (12)
+**Costo:** $5/mes (Backblaze B2) + 8 horas configuración
+ 
+ 
+### R10: Ataques de Seguridad (DDoS, SQL Injection)
+**Nivel:** 🟡 Moderado | **Responsable:** Tech Lead + Desarrolladores
+ 
+**Estrategias:**
+1. Activar Cloudflare como proxy con protección DDoS y WAF gratuito
+2. Rate limiting Nginx: 10 requests/segundo por IP
+3. Usar Django ORM exclusivamente (prevenir SQL injection)
+4. Sanitizar todos los inputs con Django Forms
+5. Aplicar parches de seguridad en <48 horas
+**Costo:** $0 (Cloudflare free) + 12 horas configuración
+ 
+ 
+### R11: Incompatibilidad de Archivos KMZ
+**Nivel:** 🟢 Bajo | **Responsable:** Desarrolladores + Product Owner
+ 
+**Estrategias:**
+1. Validación pre-upload: verificar ZIP válido con .kml
+2. Mensajes de error claros indicando qué geometría falló
+3. Modo tolerante: `ogr2ogr -skipfailures`
+4. Documentación de formato compatible para clientes
+5. Canal de soporte para archivos problemáticos
+**Costo:** 8 horas desarrollo
+ 
+ 
+### R12: Pérdida de Clientes por Downtime
+**Nivel:** 🟡 Alto | **Responsable:** Product Owner + Scrum Master
+ 
+**Estrategias:**
+1. SLA contractual: garantizar 99.5% uptime mensual
+2. Créditos por incumplimiento: descontar 10% si uptime <99%
+3. Página de status pública (Statuspage.io)
+4. Notificaciones proactivas 24 horas antes de mantenimientos
+5. Ventana de mantenimiento: Domingos 2-4 AM
+**Costo:** Incluido en estrategia R1
+ 
+ 
+### R13: Falta de Recursos Humanos
+**Nivel:** 🟢 Bajo | **Responsable:** Scrum Master + Tech Lead
+ 
+**Estrategias:**
+1. Documentación completa: README, diagramas, runbooks en GitHub
+2. Pair programming para conocimiento compartido
+3. Bus factor >1: mínimo 2 personas capaces de deployar
+4. Onboarding checklist documentado (<1 semana)
+5. Contrato con consultora externa para emergencias
+**Costo:** 20 horas documentación
+ 
+ 
+### R14: Cambios en Requisitos Legales
+**Nivel:** 🟢 Bajo | **Responsable:** Product Owner + Asesor Legal
+ 
+**Estrategias:**
+1. Cumplimiento preventivo: implementar GDPR/Habeas Data desde inicio
+2. Asesoría legal trimestral con especialista en protección de datos
+3. Arquitectura modular para agregar/quitar features
+4. Cláusula contractual permitiendo modificaciones por cambios legales
+5. Suscripción a newsletter de CRC (Comisión de Regulación)
+**Costo:** $500,000/trimestre (asesoría legal)
+ 
+ 
+### R15: Falta de Capacidad del Servidor
+**Nivel:** 🟡 Moderado | **Responsable:** Tech Lead + Product Owner
+ 
+**Estrategias:**
+1. **CRÍTICO:** Migrar a Contabo Cloud VPS L (16GB RAM, 500GB SSD, 8 cores)
+2. Arquitectura preparada para escalamiento horizontal futuro
+3. Monitoreo de recursos: Grafana + Prometheus en tiempo real
+4. Considerar auto-scaling (Kubernetes/Docker Swarm) al superar 100 clientes
+5. Proyección trimestral de crecimiento para planear upgrades
+**Costo:** €30/mes (upgrade VPS L) + 16 horas migración  
+**Timeline:** ⚠️ **CRÍTICO - Sprint 3 Semanas 1-2**
+
+---
+ 
+## Resumen de Acciones Prioritarias
+ 
+### 🔴 Acción Inmediata (Esta Semana)
+ 
+| Riesgo | Acción | Responsable | Deadline | Inversión |
+|--------|--------|-------------|----------|-----------|
+| **R15** | Upgrade servidor 16GB/500GB | Tech Lead | Sprint 3 - Semana 1 | €30/mes |
+| **R2** | Implementar Celery asíncrono | Desarrolladores | Sprint 3 - Semana 2 | 40 horas |
+ 
+### 🟡 Monitoreo Continuo
+ 
+| Riesgo | Métrica | Frecuencia |
+|--------|---------|------------|
+| **R3** | Costos Google Maps API | Mensual |
+| **R7** | Almacenamiento usado | Mensual |
+| **R8** | Performance queries | Semanal |
+ 
+### 🟢 Bajo Control
+ 
+Riesgos R11, R13, R14 tienen mitigaciones planificadas y probabilidad baja.
+ 
+---
+ 
+## Inversión Total en Mitigación de Riesgos
+ 
+| Categoría | Inversión |
+|-----------|-----------|
+| **Infraestructura (mensual)** | €45/mes (~$198,000 COP) |
+| **Desarrollo (una vez)** | 170 horas (~$8,500,000 COP) |
+| **Servicios externos** | $505,000 COP/mes |
+| **Asesoría legal** | $500,000 COP/trimestre |
+ 
+**Total estimado año 1:** ~$17,000,000 COP (pre-operación) + $8,500,000/año (operación)
+ 
+---
 
 ## Protocolo de Pruebas de Usabilidad
 
