@@ -23,7 +23,9 @@
 ### Evidencia de Ejecución
 
 **CP-002-01 – Validación exitosa de KMZ válido**
-![CP-002-01](INSERTAR_SCREENSHOT)
+![CP-002-01]
+<img width="1918" height="870" alt="image" src="https://github.com/user-attachments/assets/2e10a6f0-6bcb-44c4-b78a-5d40df1ab4c0" />
+
 
 **CP-002-02 – Rechazo de ZIP sin .kml**
 ![CP-002-02](INSERTAR_SCREENSHOT)
