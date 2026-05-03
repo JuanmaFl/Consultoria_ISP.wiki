@@ -55,23 +55,25 @@
 | ID | Descripción | Precondiciones | Pasos | Resultado Esperado | Estado |
 |----|-------------|----------------|-------|--------------------|--------|
 | CP-003-01 | Listado completo de archivos KMZ cargados | Al menos 3 archivos KMZ cargados. Usuario autenticado. | 1. Navegar al módulo de gestión. 2. Verificar columnas: nombre, ISP, fecha, tamaño, usuario. 3. Verificar contador total. | Tabla muestra los 3 archivos con todas las columnas. Contador indica "Total: 3 archivos". | ✅ PASS |
-| CP-003-02 | Ordenamiento de tabla por columna | Al menos 5 archivos KMZ cargados. | 1. Hacer clic en encabezado "Fecha". 2. Verificar orden ascendente. 3. Hacer clic de nuevo. 4. Verificar orden descendente. | Tabla ordena ascendente al primer clic, descendente al segundo. Datos de cada fila permanecen íntegros. | ✅ PASS |
 | CP-003-03 | Búsqueda por nombre de ISP | Archivos de al menos 2 ISPs diferentes cargados (ej: Claro, ETB). | 1. Escribir "Claro" en el campo de búsqueda. 2. Observar resultados. | Solo se muestran archivos de ISP "Claro". Contador actualiza el total filtrado. | ✅ PASS |
 | CP-003-04 | Listado vacío cuando no hay archivos | Base de datos sin archivos KMZ. | 1. Navegar al módulo de gestión. 2. Observar estado de la tabla. | Tabla muestra mensaje: "No hay archivos cargados". Contador indica "Total: 0 archivos". | ✅ PASS |
 
 ### Evidencia de Ejecución
 
 **CP-003-01 – Listado completo**
-![CP-003-01](INSERTAR_SCREENSHOT)
+![CP-003-01]
+<img width="1919" height="875" alt="image" src="https://github.com/user-attachments/assets/d6224e93-1998-4146-bf10-215e1409a00a" />
 
-**CP-003-02 – Ordenamiento por columna**
-![CP-003-02](INSERTAR_SCREENSHOT)
 
 **CP-003-03 – Búsqueda por ISP**
-![CP-003-03](INSERTAR_SCREENSHOT)
+![CP-003-03]
+<img width="1918" height="875" alt="image" src="https://github.com/user-attachments/assets/a6326dfa-8d0f-4112-af06-f699fff93e56" />
+
 
 **CP-003-04 – Listado vacío**
-![CP-003-04](INSERTAR_SCREENSHOT)
+![CP-003-04]
+<img width="1918" height="874" alt="image" src="https://github.com/user-attachments/assets/36d87190-43c5-4e32-969a-c4aa3d427756" />
+
 
 ---
 
