@@ -28,13 +28,17 @@
 
 
 **CP-002-02 – Rechazo de ZIP sin .kml**
-![CP-002-02](INSERTAR_SCREENSHOT)
+![CP-002-02]
+<img width="1919" height="875" alt="image" src="https://github.com/user-attachments/assets/0243a61d-b48d-4c7b-9e56-4aae947d1996" />
+
 
 **CP-002-03 – Rechazo de extensión incorrecta**
-![CP-002-03](INSERTAR_SCREENSHOT)
+![CP-002-03]<img width="1919" height="871" alt="image" src="https://github.com/user-attachments/assets/8608d91c-c312-4225-8b45-eab961458ed9" />
 
 **CP-002-04 – Rechazo de KMZ corrupto**
-![CP-002-04](INSERTAR_SCREENSHOT)
+![CP-002-04]
+<img width="1919" height="874" alt="image" src="https://github.com/user-attachments/assets/b44cbaf7-e28c-4975-b840-1ba761d84274" />
+
 
 ---
 
