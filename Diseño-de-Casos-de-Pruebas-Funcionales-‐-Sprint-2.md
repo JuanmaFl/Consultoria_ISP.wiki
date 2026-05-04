@@ -207,19 +207,26 @@ Despues de recargar
 |----|-------------|----------------|-------|--------------------|--------|
 | CP-011-01 | Descarga exitosa de CSV con resultados | Al menos una consulta de cobertura con resultados. Usuario autenticado. | 1. Realizar consulta de cobertura. 2. Hacer clic en "Descargar CSV". 3. Verificar el archivo descargado. | Archivo descargado automáticamente. Nombre: `reporte_YYYY-MM-DD.csv`. Columnas correctas. Datos coinciden con los mostrados en pantalla. | ✅ PASS |
 | CP-011-02 | Nombre del archivo CSV incluye la fecha actual | Resultados de cobertura disponibles. | 1. Hacer clic en "Descargar CSV". 2. Revisar el nombre del archivo. | Nombre del archivo sigue el formato `reporte_YYYY-MM-DD.csv` con la fecha del sistema. | ✅ PASS |
-| CP-011-03 | Intento de descarga sin resultados | Sin consultas realizadas o resultados vacíos. | 1. Sin consulta previa, intentar hacer clic en "Descargar CSV". | Botón deshabilitado O mensaje: "No hay resultados para exportar". No se genera archivo vacío. | ✅ PASS |
+| CP-011-03 | Intento de descarga sin resultados | Sin consultas realizadas o resultados vacíos. | 1. Sin consulta previa, intentar hacer clic en "Descargar CSV". | Botón deshabilitado O mensaje: "No hay resultados para exportar". No se genera archivo vacío. | ❌ FAIL |
 | CP-011-04 | Validación de estructura interna del CSV | CSV ya descargado de una consulta con 3 resultados. | 1. Abrir el CSV en editor de texto. 2. Verificar encabezados. 3. Verificar filas de datos. | Primera fila con encabezados exactos. Filas de datos válidos. Encoding UTF-8 sin caracteres rotos. | ✅ PASS |
 
 ### Evidencia de Ejecución
 
 **CP-011-01 – Descarga exitosa**
-![CP-011-01](INSERTAR_SCREENSHOT)
+![CP-011-01]<img width="1918" height="875" alt="image" src="https://github.com/user-attachments/assets/0b781920-cec5-49e1-9ddf-4042906b8bb9" />
 
 **CP-011-02 – Nombre con fecha**
-![CP-011-02](INSERTAR_SCREENSHOT)
+![CP-011-02]
+<img width="1902" height="1006" alt="image" src="https://github.com/user-attachments/assets/397705e7-5141-4213-9402-1051a65bb56c" />
+
 
 **CP-011-03 – Sin resultados**
-![CP-011-03](INSERTAR_SCREENSHOT)
+![CP-011-03]
+<img width="1886" height="693" alt="image" src="https://github.com/user-attachments/assets/aedff257-8ed6-452a-b676-85d3ef7612b6" />
+
+
 
 **CP-011-04 – Estructura interna del CSV**
-![CP-011-04](INSERTAR_SCREENSHOT)
+![CP-011-04]
+<img width="1463" height="766" alt="image" src="https://github.com/user-attachments/assets/d33fce13-d42e-4b51-ae61-12b16f8c1eef" />
+
