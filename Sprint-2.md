@@ -657,3 +657,413 @@ Para cada tarea se define la hipótesis de diseño basada en supuestos previos, 
 | Tarea 7 — Generación de reporte | Analista de cobertura | < 2 minutos | 80% |
 
 > **Meta global de satisfacción:** Puntaje SUS ≥ 70 puntos (categoría "Bueno" según la escala estándar de Jakob Nielsen).
+
+# Pruebas Automáticas de Software 
+
+> **Sistema de Consulta de Cobertura ISP**
+
+---
+
+## 1. Estrategia de Pruebas
+
+Las siguientes 6 historias de usuario del Sprint 2 fueron cubiertas con pruebas de integración, validando el contrato real de cada endpoint de la API.
+
+| HU | Funcionalidad | Tipo | Justificación |
+|---|---|---|---|
+| **HU-002** | Validar formato KMZ | Integración | La validación del archivo ocurre en el backend a través del endpoint `/api/upload-kmz/`. Una prueba de integración verifica el contrato real de la API. |
+| **HU-003** | Ver lista de archivos KMZ cargados | Integración | El listado consulta la base de datos. La prueba valida que `/api/listar-kmz/` retorna la estructura correcta con todos los campos requeridos. |
+| **HU-004** | Eliminar archivos KMZ obsoletos | Integración | La eliminación requiere interacción con la base de datos. La prueba valida el endpoint DELETE con archivo existente e inexistente. |
+| **HU-007** | Filtrar resultados por ISP específico | Integración | El filtro por ISP se implementa en `/api/detalle-isp/<nombre>/`. La prueba valida respuesta correcta para ISP existente e inexistente. |
+| **HU-015** | Activar/desactivar capas de ISPs en el mapa | Integración | Las capas se alimentan de `/api/detalle-kmz/<archivo>/`. La prueba valida geometrías correctas y manejo de error. |
+| **HU-011** | Descargar reporte CSV con resultados | Integración | La consulta masiva implica cargar un CSV y procesarlo. La prueba valida `/api/bulk-query/upload/` con CSV válido e inválido. |
+
+> **Nota:** Las pruebas automáticas no reemplazan las pruebas manuales. Estas deben enfocarse en la experiencia del mapa interactivo, la usabilidad del drag & drop y la legibilidad visual de los resultados.
+
+---
+
+## 2. Pruebas Ejecutadas
+
+Las siguientes 12 pruebas cubren las 6 historias de usuario del Sprint 2 con una prueba de happy path y una de flujo alternativo por cada una.
+
+---
+
+### HU-002 — Validar formato KMZ
+
+#### TEST-HU002-01 · Subida de archivo KMZ con formato válido es aceptada
+
+- **Tipo:** Integración — Happy Path
+- **Descripción:** Se envía un archivo `.kmz` bien formado cuyo nombre contiene el nombre del proveedor. El sistema debe procesarlo y retornar las estadísticas del archivo.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `POST` |
+| **URL** | `https://86.48.21.76/cobertura/api/upload-kmz/` |
+| **Content-Type** | `multipart/form-data` |
+| **Archivo** | `avidtel_zona_test.kmz` — archivo KMZ válido (ZIP con doc.kml) |
+
+**Resultado esperado:** HTTP 201 · JSON con campo `estadisticas` que incluye `total_elementos >= 1`, `guardados >= 1`, `errores = 0`
+
+**Resultado obtenido:**
+```json
+HTTP 201
+{
+  "mensaje": "Archivo procesado exitosamente",
+  "proveedor": "Avidtel",
+  "estadisticas": {
+    "total_elementos": 1,
+    "guardados": 1,
+    "errores": 0
+  }
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+#### TEST-HU002-02 · Subida de archivo con extensión no permitida es rechazada
+
+- **Tipo:** Integración — Flujo Alternativo
+- **Descripción:** Se envía un archivo `.txt` que no corresponde a un formato KMZ válido. El sistema debe rechazarlo con un error descriptivo.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `POST` |
+| **URL** | `https://86.48.21.76/cobertura/api/upload-kmz/` |
+| **Content-Type** | `multipart/form-data` |
+| **Archivo** | `archivo_invalido.txt` — contenido de texto plano |
+
+**Resultado esperado:** HTTP 400 · JSON con campo `error` describiendo el problema de formato
+
+**Resultado obtenido:**
+```json
+HTTP 400
+{
+  "error": "Formato no válido. Solo se permiten archivos .kmz o .kml"
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+### HU-003 — Ver lista de archivos KMZ cargados
+
+#### TEST-HU003-01 · Listado de archivos KMZ retorna todos los registros con estructura correcta
+
+- **Tipo:** Integración — Happy Path
+- **Descripción:** Se consulta el endpoint de listado con una sesión autenticada. El sistema debe retornar todos los archivos cargados con sus campos completos.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `GET` |
+| **URL** | `https://86.48.21.76/cobertura/api/listar-kmz/` |
+| **Parámetros** | Ninguno |
+
+**Resultado esperado:** HTTP 200 · JSON con `total_archivos > 0` y lista de archivos con campos: `nombre`, `proveedor`, `total_elementos`, `fecha_subida`
+
+**Resultado obtenido:**
+```json
+HTTP 200
+{
+  "total_archivos": 34,
+  "archivos": [
+    { "nombre": "Ruta Medellín Pajarito...", "..." : "..." }
+  ]
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+#### TEST-HU003-02 · Acceso al listado sin autenticación es denegado
+
+- **Tipo:** Integración — Flujo Alternativo
+- **Descripción:** Se intenta consultar el listado de archivos sin una sesión activa. El sistema debe denegar el acceso.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `GET` |
+| **URL** | `https://86.48.21.76/cobertura/api/listar-kmz/` |
+| **Parámetros** | Ninguno — sin cookies de sesión |
+
+**Resultado esperado:** HTTP 401 o HTTP 403 · Respuesta de error de autenticación
+
+**Resultado obtenido:**
+```json
+HTTP 403
+{
+  "detail": "Las credenciales de autenticación no se proveyeron."
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+### HU-004 — Eliminar archivos KMZ obsoletos
+
+#### TEST-HU004-01 · Eliminación de un archivo KMZ existente es exitosa
+
+- **Tipo:** Integración — Happy Path
+- **Descripción:** Se solicita la eliminación de un archivo KMZ que existe en el sistema usando su nombre como identificador.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `DELETE` |
+| **URL** | `https://86.48.21.76/cobertura/api/archivos-kmz/Fibra%20ERT.kmz/` |
+| **Parámetros** | Nombre del archivo en la URL |
+
+**Resultado esperado:** HTTP 200 · JSON con mensaje de confirmación y número de geometrías eliminadas
+
+**Resultado obtenido:**
+```json
+HTTP 200
+{
+  "mensaje": "Archivo eliminado exitosamente",
+  "archivo": "Fibra ERT.kmz",
+  "elementos_eliminados": 96
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+#### TEST-HU004-02 · Intento de eliminar un archivo KMZ inexistente retorna error 404
+
+- **Tipo:** Integración — Flujo Alternativo
+- **Descripción:** Se intenta eliminar un archivo que no existe en el sistema.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `DELETE` |
+| **URL** | `https://86.48.21.76/cobertura/api/archivos-kmz/archivo_que_no_existe.kmz/` |
+| **Parámetros** | Nombre de archivo inexistente en la URL |
+
+**Resultado esperado:** HTTP 404 · JSON con mensaje indicando que el archivo no fue encontrado
+
+**Resultado obtenido:**
+```json
+HTTP 404
+{
+  "error": "Archivo KMZ 'archivo_que_no_existe.kmz' no encontrado en el sistema"
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+### HU-007 — Filtrar resultados por ISP específico
+
+#### TEST-HU007-01 · Consultar detalle de ISP existente retorna información completa
+
+- **Tipo:** Integración — Happy Path
+- **Descripción:** Se consulta el detalle de un ISP que existe en el sistema. Debe retornar el resumen completo con totales.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `GET` |
+| **URL** | `https://86.48.21.76/cobertura/api/detalle-isp/Fibra%20Óptica%20Antioquia/` |
+| **Parámetros** | Nombre del ISP en la URL |
+
+**Resultado esperado:** HTTP 200 · JSON con `nombre_isp`, `resumen` con totales y lista de zonas con coordenadas centrales
+
+**Resultado obtenido:**
+```json
+HTTP 200
+{
+  "nombre_isp": "Fibra Óptica Antioquia",
+  "resumen": {
+    "total_registros": 8759
+  },
+  "zonas": ["..."]
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+#### TEST-HU007-02 · Consultar un ISP que no existe retorna error 404
+
+- **Tipo:** Integración — Flujo Alternativo
+- **Descripción:** Se consulta el detalle de un ISP con un nombre que no está registrado en el sistema.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `GET` |
+| **URL** | `https://86.48.21.76/cobertura/api/detalle-isp/ISP_NO_EXISTE/` |
+| **Parámetros** | Nombre de ISP inexistente en la URL |
+
+**Resultado esperado:** HTTP 404 · JSON con mensaje de error descriptivo
+
+**Resultado obtenido:**
+```json
+HTTP 404
+{
+  "error": "ISP \"ISP_NO_EXISTE\" no encontrado"
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+### HU-015 — Activar/desactivar capas de ISPs en el mapa
+
+#### TEST-HU015-01 · Obtener geometrías de un archivo KMZ para renderizar capa en el mapa
+
+- **Tipo:** Integración — Happy Path
+- **Descripción:** Se consulta el detalle completo de un archivo KMZ existente. Debe retornar todas las geometrías necesarias para activar la capa visual.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `GET` |
+| **URL** | `https://86.48.21.76/cobertura/api/detalle-kmz/CONSOLIDADO%20ACCESO%20BOGOTA.../` |
+| **Parámetros** | Nombre del archivo KMZ en la URL |
+
+**Resultado esperado:** HTTP 200 · JSON con `proveedor`, resumen de elementos, lista de elementos con tipo y geometría
+
+**Resultado obtenido:**
+```json
+HTTP 200
+{
+  "archivo_kmz": "CONSOLIDADO ACCESO BOGOTA...",
+  "proveedor": "Somos Bogota",
+  "resumen": {
+    "total_registros": 129
+  }
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+#### TEST-HU015-02 · Solicitar capa de un archivo KMZ inexistente retorna error controlado
+
+- **Tipo:** Integración — Flujo Alternativo
+- **Descripción:** Se solicita la geometría de un archivo KMZ que no existe. El sistema debe responder con error 404.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `GET` |
+| **URL** | `https://86.48.21.76/cobertura/api/detalle-kmz/archivo_inexistente.kmz/` |
+| **Parámetros** | Nombre de archivo inexistente en la URL |
+
+**Resultado esperado:** HTTP 404 · JSON con mensaje indicando que el archivo no fue encontrado
+
+**Resultado obtenido:**
+```json
+HTTP 404
+{
+  "error": "Archivo KMZ 'archivo_inexistente.kmz' no encontrado en el sistema"
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+### HU-011 — Descargar reporte CSV con resultados
+
+#### TEST-HU011-01 · Procesamiento de CSV con coordenadas válidas es exitoso
+
+- **Tipo:** Integración — Happy Path
+- **Descripción:** Se sube un archivo CSV con columnas `latitud` y `longitud` con coordenadas válidas de Colombia.
+
+| Campo | Valor |
+|---|---|
+| **Método** | `POST` |
+| **URL** | `https://86.48.21.76/cobertura/api/bulk-query/upload/` |
+| **Content-Type** | `multipart/form-data` |
+| **Archivo** | `consulta_prueba.csv` — 2 registros con coordenadas de Bogotá y Medellín |
+
+**Resultado esperado:** HTTP 200 · JSON con `tipo` (sincrono/asincrono), `total_registros = 2`
+
+**Resultado obtenido:**
+```json
+HTTP 200
+{
+  "tipo": "sincrono",
+  "total_registros": 2,
+  "archivo_salida_url": "/cobertura/media/bulk_results/resultado_consulta_20260428.csv"
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+#### TEST-HU011-02 · CSV con columnas incorrectas es rechazado con mensaje de error
+
+- **Tipo:** Integración — Flujo Alternativo
+- **Descripción:** Se sube un archivo CSV que no tiene las columnas requeridas (`latitud`/`longitud` o `direccion`).
+
+| Campo | Valor |
+|---|---|
+| **Método** | `POST` |
+| **URL** | `https://86.48.21.76/cobertura/api/bulk-query/upload/` |
+| **Content-Type** | `multipart/form-data` |
+| **Archivo** | `archivo_malo.csv` — columnas incorrectas sin datos geográficos |
+
+**Resultado esperado:** HTTP 400 · JSON con campo `error` explicando que las columnas no son válidas
+
+**Resultado obtenido:**
+```json
+HTTP 400
+{
+  "error": "El archivo CSV debe contener columnas 'latitud' y 'longitud', o una columna 'direccion'"
+}
+```
+
+**Estado: ✅ PASSED**
+
+---
+
+## 3. Resumen de Resultados
+
+| ID | HU | Prueba | Tipo | Estado |
+|---|---|---|---|---|
+| TEST-HU002-01 | HU-002 | Subida de KMZ válido aceptada | Happy Path | ✅ PASSED |
+| TEST-HU002-02 | HU-002 | Archivo con extensión inválida rechazado | Flujo Alternativo | ✅ PASSED |
+| TEST-HU003-01 | HU-003 | Listado retorna 34 archivos con estructura correcta | Happy Path | ✅ PASSED |
+| TEST-HU003-02 | HU-003 | Acceso sin autenticación denegado | Flujo Alternativo | ✅ PASSED |
+| TEST-HU004-01 | HU-004 | Eliminación de archivo existente exitosa | Happy Path | ✅ PASSED |
+| TEST-HU004-02 | HU-004 | Eliminación de archivo inexistente retorna 404 | Flujo Alternativo | ✅ PASSED |
+| TEST-HU007-01 | HU-007 | Detalle de ISP existente con 8759 registros | Happy Path | ✅ PASSED |
+| TEST-HU007-02 | HU-007 | ISP inexistente retorna error 404 | Flujo Alternativo | ✅ PASSED |
+| TEST-HU015-01 | HU-015 | Geometrías del KMZ de Bogotá con 129 elementos | Happy Path | ✅ PASSED |
+| TEST-HU015-02 | HU-015 | KMZ inexistente retorna error controlado | Flujo Alternativo | ✅ PASSED |
+| TEST-HU011-01 | HU-011 | CSV con 2 coordenadas procesado exitosamente | Happy Path | ✅ PASSED |
+| TEST-HU011-02 | HU-011 | CSV con columnas incorrectas rechazado | Flujo Alternativo | ✅ PASSED |
+
+| Total | Pasaron | Fallaron | Cobertura HUs |
+|---|---|---|---|
+| **12** | **12** | **0** | **6 / 6 (100%)** |
+
+---
+
+## 4. Deuda Técnica
+
+Los siguientes ítems representan deuda técnica identificada durante el Sprint 2 que debe abordarse en sprints posteriores.
+
+| Ítem | Descripción | Impacto | Plan de Cierre |
+|---|---|---|---|
+| **Coverage del código** | No se tiene configurada herramienta de medición de cobertura integrada al pipeline de CI/CD |  Medio | Configurar `pytest-cov` en Sprint 3 y agregar reporte al pipeline |
+| **Análisis estático** | No se corrigieron todos los warnings detectados en Sprint 1 por ESLint / Flake8 |  Bajo | Ejecutar y corregir en Sprint 3 como parte de la revisión de PR |
+| **Pruebas E2E del mapa** | Las interacciones del mapa no tienen cobertura automatizada | Alto | Implementar pruebas E2E con Cypress o Playwright en Sprint 3 |
+| **Ejecución automática en PR** | Las pruebas no están configuradas para ejecutarse automáticamente en cada pull request |  Medio | Configurar pipeline CI/CD en Sprint 3 |
+
+---
+
+## 5. Imagenes
+
+### Pruebas Automáticas de Software
+
+<img width="1536" height="510" alt="Evidencia ejecución pruebas - vista 1" src="https://github.com/user-attachments/assets/b8649f9d-74ce-4c4c-b3e9-9e48e4447a19" />
+
+<img width="1536" height="517" alt="Evidencia ejecución pruebas - vista 2" src="https://github.com/user-attachments/assets/948578da-93a5-41cc-8b07-51d1b425f400" />
